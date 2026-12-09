@@ -342,6 +342,103 @@ footer a{color:var(--creme)}
 .lq .pimg{width:46px;height:46px;border-radius:7px}
 .screen::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0006 0,#0000 22%,#0000 50%,#000b 100%);pointer-events:none}
 .screen .vtop{color:#ffffffb0}.screen .vtop b{color:#fff;border-color:#fff}
+
+/* ===== MINIMAL: segue o site assessoriaforja.com.br ===== */
+body{font-size:16px;line-height:1.6}
+.band{padding-block:clamp(72px,9vw,128px)}
+.band:not(.dark){background-color:var(--creme);background-image:radial-gradient(#15141312 1px,transparent 1.2px);background-size:22px 22px}
+.alt{background-color:var(--creme)}
+h1,h2,h3{font-weight:600;letter-spacing:-.04em}
+h1{font-size:clamp(38px,5vw,64px);line-height:1.02}
+.hero h1{font-size:clamp(38px,4.6vw,60px)}
+h2{font-size:clamp(32px,4.2vw,52px);line-height:1.04;margin-bottom:22px;max-width:18ch}
+h3{font-weight:600;letter-spacing:-.025em}
+.r{color:var(--brasa)}
+.dark .r,.hero .r{color:var(--brasa2)}
+.eb{font:600 12px/1.4 Geist,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--brasa);margin:0 0 18px}
+.dark .eb,.hero .eb{color:var(--brasa2)}
+.hero .tag.eb{font-size:12px;margin-bottom:22px}
+.lead{font-size:clamp(16px,1.4vw,18px);line-height:1.65}
+.mut{color:#5F5A54}
+.dark .mut,.dark .lead{color:#ADA69C}
+.final .eb,.final h2{margin-inline:auto}
+nav{background:color-mix(in srgb,var(--coal) 88%,transparent);border-bottom:1px solid #ffffff10}
+nav .links{font:500 14px Geist,sans-serif;gap:26px}
+nav .links a{opacity:.7}
+nav .links a:hover{color:var(--creme);opacity:1}
+.btn{min-height:50px;padding:0 24px;border-radius:999px;font:700 13px Geist,sans-serif;letter-spacing:.04em;text-transform:uppercase;gap:14px}
+.btn.buy{padding:0 7px 0 24px;box-shadow:0 10px 30px -12px #3A7A3399}
+.btn.buy::after{content:"→";display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#2C5E27;font:600 16px/1 Geist,sans-serif;letter-spacing:0}
+.btn.ghost{border:1px solid #ffffff38}
+.btn.sm{min-height:42px;font-size:12px}
+.btn.sm::after{width:30px;height:30px}
+.hero{min-height:min(78vh,760px)}
+header.band.dark{background-color:var(--coal);background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px),radial-gradient(ellipse at 50% 110%,#C42E2540,transparent 60%);background-size:64px 64px,64px 64px,100% 100%}
+.spark{display:none}
+.chn{min-height:38px;padding:0 14px;border-radius:6px;font-size:15px;letter-spacing:-.01em}
+.chn::before{width:7px;height:7px;border-radius:1px}
+.ticks{font:500 16px Montserrat,sans-serif;gap:10px 24px;margin-bottom:10px}
+.ticks li::before{content:"";width:9px;height:9px;border-radius:0;background:var(--brasa2)}
+.hl{font-size:15px;margin-bottom:30px}
+.hl b{color:var(--creme)}
+.phone{box-shadow:0 40px 80px -30px #000}
+.shop{border-radius:8px;box-shadow:0 18px 40px -24px #000}
+.screen .ai{border-radius:3px}
+.proof{gap:0;border-top:1px solid #ffffff1a;margin-top:clamp(48px,6vw,80px)}
+.pf{background:none;border:0;border-right:1px solid #ffffff1a;border-radius:0;padding:28px 26px 8px}
+.pf:first-child{padding-left:0}.pf:last-child{border-right:0}
+.pf:hover{transform:none}
+.pf::after{display:none}
+.pf .ic{display:none}
+.pf strong{font-size:clamp(40px,4vw,54px);color:var(--brasa2)}
+.pf strong em{color:var(--brasa2)}
+.pf>span{font-size:14.5px;color:#ADA69C}
+.viz .tg,.viz .d3{border-radius:3px}
+.box{background:#FFFDF9;border:1px solid var(--line);border-radius:4px;box-shadow:none}
+.list li::before{width:9px;height:9px;margin-top:8px}
+.mech{gap:0;border:1px solid var(--line);background:#FFFDF9;border-radius:0;margin-top:48px}
+.mech .box{border:0;border-right:1px solid var(--line);border-radius:0;background:none}
+.mech .box:last-child{border-right:0}
+.mech .n{font-size:15px;font-family:Geist,sans-serif;font-weight:600;display:inline-block;background:var(--coal);color:var(--creme);padding:3px 7px;margin-bottom:16px;letter-spacing:.04em}
+.mech .n::before{content:"0"}
+.opts button{border-radius:4px;border:1px solid #ffffff26;background:transparent;font-size:14.5px}
+.opts button[aria-pressed=true]{background:var(--creme);color:var(--ink);border-color:var(--creme)}
+.qres{border-radius:6px}
+.days::before{left:21px;width:1px}
+.days li{grid-template-columns:44px minmax(0,1fr);gap:22px;padding:14px 0;border-bottom:1px solid #15141312}
+.days .d{width:44px;height:44px;border-radius:2px;font-size:24px;box-shadow:0 0 0 5px var(--creme)}
+.days .d small{font-size:8.5px;letter-spacing:.08em;text-transform:uppercase}
+.days .bl{border-radius:2px;font:600 11px Geist,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px}
+.days b{font-weight:600;letter-spacing:-.02em}
+.tile{border-radius:6px;border-color:#ffffff14;background:#1B1918}
+.pill{border-radius:3px!important}
+.combo{border-radius:6px;border:1px solid #C42E2599;box-shadow:none}
+.combo .flag{border-radius:2px;font:600 11px Geist,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px}
+.combo .chn{border-radius:4px;min-height:30px;font-size:13px}
+.inc li::before{width:8px;height:8px;background:var(--brasa2)}
+.card{border-radius:6px;box-shadow:none}
+.card .go{border-radius:999px!important;font:700 13px Geist,sans-serif;letter-spacing:.04em;text-transform:uppercase;min-height:48px}
+.card .cd{border-radius:3px;font:600 11px Geist,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.card .add span{border-radius:3px}
+.calc{border-radius:6px}
+.fl .in,.opts button{border-radius:4px}
+.steps{gap:10px}
+.step{border-radius:4px 4px 0 0}
+.step:nth-child(4){box-shadow:none}
+.base{border-radius:0;height:4px}
+.truth .box h3{flex-wrap:wrap}
+.truth .sp{font:600 11px Geist,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.seal{width:auto;aspect-ratio:auto;border-radius:6px;background:none;color:var(--brasa);border:3px solid var(--brasa);outline:1px solid var(--brasa);outline-offset:4px;padding:18px 26px;transform:rotate(-4deg);display:block;text-align:center}
+.seal .num{display:block;font-size:clamp(48px,5vw,64px);line-height:.9}
+.seal small{font:400 22px/1 "Bebas Neue",sans-serif;letter-spacing:.08em}
+summary{font-weight:600;letter-spacing:-.02em}
+summary::after{font-weight:300}
+footer{background:var(--coal);border-top:1px solid #ffffff10;background-image:none!important}
+.bar{border-top:1px solid #ffffff14}
+
+@media(max-width:960px){.mech .box{border-right:0;border-bottom:1px solid var(--line)}.mech .box:last-child{border-bottom:0}.pf{border-right:0;border-bottom:1px solid #ffffff1a;padding-left:0}.proof{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:24px}}
+.bar .btn{white-space:nowrap}
+section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
 </style>
 </head>
 <body>
@@ -373,8 +470,8 @@ footer a{color:var(--creme)}
 <header class="band dark" id="topo"><div class="wrap">
   <div class="hero">
     <div>
-      <span class="tag" id="heroTag">Desafio Três Vitrines · 10 dias</span>
-      <h1>Comece a vender nos 3 maiores marketplaces do Brasil</h1>
+      <span class="tag eb" id="heroTag">Desafio Três Vitrines · 10 dias</span>
+      <h1>Comece a vender nos 3 maiores marketplaces <span class="r">do Brasil.</span></h1>
       <div class="chs" aria-label="Os três canais"><span class="chn sh">Shopee</span><span class="chn tk">TikTok Shop</span><span class="chn ml">Mercado Livre</span></div>
       <ul class="ticks"><li>Sem estoque</li><li>Sem CNPJ</li><li>Sem mostrar o rosto</li></ul>
       <p class="hl"><b>10 dias</b> · 1 tarefa por dia · a IA faz os vídeos</p>
@@ -407,7 +504,8 @@ footer a{color:var(--creme)}
 <section class="band" id="como"><div class="wrap">
   <div class="two">
     <div>
-      <h2>Vende primeiro. Estoca depois.</h2>
+      <p class="eb">Como funciona</p>
+  <h2>Vende primeiro.<br><span class="r">Estoca depois.</span></h2>
       <p class="lead mut">A maioria das pessoas trava antes de começar: acha que precisa comprar estoque, abrir CNPJ e aparecer nos vídeos. Não precisa. Você começa como afiliado: divulga produtos de outras lojas e ganha comissão em cada venda, paga pelo próprio marketplace.</p>
       <p class="lead mut">Enquanto isso, os seus números mostram o que vende de verdade. Estoque e CNPJ só entram depois, e só para o produto que já provou que vende.</p>
     </div>
@@ -434,7 +532,8 @@ footer a{color:var(--creme)}
 </div></section>
 
 <section class="band dark" id="canal"><div class="wrap">
-  <h2>Qual marketplace é o seu?</h2>
+  <p class="eb">Seu canal</p>
+  <h2>Qual marketplace<br><span class="r">é o seu?</span></h2>
   <p class="lead mut">Três perguntas e a gente te diz por onde começar.</p>
   <div class="quiz">
     <div id="quiz">
@@ -453,13 +552,15 @@ footer a{color:var(--creme)}
 </div></section>
 
 <section class="band" id="dias"><div class="wrap">
-  <h2>Os 10 dias, um de cada vez</h2>
+  <p class="eb">O desafio</p>
+  <h2>Os 10 dias,<br><span class="r">um de cada vez.</span></h2>
   <p class="lead mut">Os quatro primeiros dias montam a base, que serve para os três canais. Depois, cada canal ganha os seus dias. No plano de um canal só, são 7 dias: a base, os 2 dias do canal e a live.</p>
   <ol class="days" id="dayList"></ol>
 </div></section>
 
 <section class="band dark" id="recebe"><div class="wrap">
-  <h2>Por dentro do que você recebe</h2>
+  <p class="eb">Os entregáveis</p>
+  <h2>Por dentro do que<br><span class="r">você recebe.</span></h2>
   <p class="lead mut">Não é só aula. São ferramentas que você usa todo dia, no celular ou no computador, feitas para quem está começando do zero.</p>
   <div class="mk">
 
@@ -553,7 +654,8 @@ footer a{color:var(--creme)}
 </div></section>
 
 <section class="band alt" id="planos"><div class="wrap">
-  <h2>Escolha como começar</h2>
+  <p class="eb">Planos</p>
+  <h2>Escolha<br><span class="r">como começar.</span></h2>
   <p class="lead mut" id="planLead">Um canal ou os três. No plano dos três, a lista de fornecedores e a calculadora de todos os canais já vêm dentro.</p>
   <div class="plans">
     <article class="combo">
@@ -584,7 +686,8 @@ footer a{color:var(--creme)}
 </div></section>
 
 <section class="band" id="junto"><div class="wrap">
-  <h2>Faça a conta antes de começar</h2>
+  <p class="eb">Calculadora</p>
+  <h2>Faça a conta<br><span class="r">antes de começar.</span></h2>
   <p class="lead mut">Uma amostra da Calculadora dos Seus Números. Coloque o preço de um produto, a comissão e quantas vendas você imagina por mês.</p>
   <div class="calc">
     <div>
@@ -602,7 +705,8 @@ footer a{color:var(--creme)}
 </div></section>
 
 <section class="band dark" id="caminho"><div class="wrap">
-  <h2>O desafio é o primeiro degrau</h2>
+  <p class="eb">Depois do desafio</p>
+  <h2>O desafio é o<br><span class="r">primeiro degrau.</span></h2>
   <p class="lead mut">Quem quiser continuar tem o caminho inteiro, do primeiro vídeo até a sua marca vendendo com a gente operando. Cada degrau entrega uma coisa concreta.</p>
   <div class="steps">
     <div class="step"><span class="num">1</span><b>Desafio Três Vitrines</b><span>Você aprende a vender sem estoque e sem CNPJ, com vídeos no ar.</span></div>
@@ -614,7 +718,8 @@ footer a{color:var(--creme)}
 </div></section>
 
 <section class="band" id="verdade"><div class="wrap">
-  <h2>A verdade sobre cada canal</h2>
+  <p class="eb">Sem promessa</p>
+  <h2>A verdade sobre<br><span class="r">cada canal.</span></h2>
   <p class="lead mut">A gente prefere que você saiba antes de comprar. Cada programa de afiliado tem as suas regras, e elas mudam: no desafio, você confere tudo no portal oficial junto com a gente.</p>
   <div class="truth">
     <div class="box"><h3>Shopee <span class="sp">mais rápido</span></h3><p class="mut">Aceita CPF e não pede número mínimo de seguidores. Pede um perfil público em rede social, que você monta no dia 1. É por onde a maioria começa.</p></div>
@@ -625,9 +730,10 @@ footer a{color:var(--creme)}
 
 <section class="band alt" id="garantia"><div class="wrap">
   <div class="guar">
-    <div class="seal" aria-hidden="true"><div><span class="num">7 dias</span><small>de garantia</small></div></div>
+    <div class="seal" aria-hidden="true"><span class="num">7 dias</span><small>de garantia</small></div>
     <div>
-      <h2>Duas garantias, sem letra miúda</h2>
+      <p class="eb">Garantia</p>
+  <h2>Duas garantias,<br><span class="r">sem letra miúda.</span></h2>
       <p class="lead"><b>Garantia incondicional de 7 dias.</b> Não gostou, pede o dinheiro de volta dentro de 7 dias, sem precisar explicar.</p>
       <p class="lead"><b>Garantia de processo.</b> Fez todas as tarefas e não ficou com os seus vídeos no ar? A gente devolve o valor. A gente não promete quanto você vai ganhar. Promete o caminho e a sua vitrine montada.</p>
     </div>
@@ -635,12 +741,14 @@ footer a{color:var(--creme)}
 </div></section>
 
 <section class="band" id="duvidas"><div class="wrap">
-  <h2>Dúvidas</h2>
+  <p class="eb">Perguntas</p>
+  <h2>Ficou alguma<br><span class="r">dúvida?</span></h2>
   <div class="faq" id="faq"></div>
 </div></section>
 
 <section class="band dark final"><div class="wrap">
-  <h2>Sua primeira vitrine pode estar no ar em poucos dias</h2>
+  <p class="eb">Turma Fundadora</p>
+  <h2>Sua primeira vitrine<br><span class="r">pode estar no ar em poucos dias.</span></h2>
   <p class="lead">Sem estoque, sem CNPJ, sem mostrar o rosto. Uma tarefa por dia, e a gente junto.</p>
   <div class="ctas"><a class="btn buy" data-buy="combo" href="#planos">Quero os três canais</a><a class="btn ghost" href="#canal">Descobrir meu canal</a></div>
 </div></section>
