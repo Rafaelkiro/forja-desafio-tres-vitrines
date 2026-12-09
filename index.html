@@ -629,7 +629,7 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
 
     <article class="tile wide">
       <div>
-        <span class="pill g">Incluso no Três Canais · +R$ 27 nos outros planos</span>
+        <span class="pill g">Incluso no plano 3 canais · +R$ 27 nos outros planos</span>
         <h3>Calculadoras de precificação</h3>
         <p>Uma para cada canal, pronta para usar. Você coloca o custo do produto e vê na hora a taxa, o frete, o imposto, o lucro por venda e o preço mínimo para não ter prejuízo. Vem inclusa no plano dos 3 canais. Nos outros planos, dá para adicionar na finalização da compra.</p>
       </div>
@@ -687,7 +687,7 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
           </div>
         </div></div>
       </div>
-      <div><span class="pill g">Incluso no Três Canais · +R$ 37 nos outros planos</span><h3>FORJA IA</h3><p>15 aulas para fazer foto principal, foto de uso, infográfico e vídeo curto do produto com IA, dentro das regras de cada canal. Vem com biblioteca de prompts.</p></div>
+      <div><span class="pill g">Incluso no plano 3 canais · +R$ 37 nos outros planos</span><h3>FORJA IA</h3><p>15 aulas para fazer foto principal, foto de uso, infográfico e vídeo curto do produto com IA, dentro das regras de cada canal. Vem com biblioteca de prompts.</p></div>
     </article>
 
     <article class="tile">
@@ -859,7 +859,7 @@ const SOLO = [
 const MARK = {shopee: ['S', 'c-sh'], tiktok: ['T', 'c-tk'], ml: ['M', 'c-ml']};
 const BUMPS = [['Calculadoras de precificação', 'uma para cada canal', 27], ['FORJA IA', 'fotos e vídeos do produto com IA', 37], ['Lista de Fornecedores', 'atacados e fábricas no Brasil', 37], ['Lista de Produtos', 'ideias para começar a vender', 27]];
 const BT = BUMPS.reduce((t, b) => t + b[2], 0);
-$('solo').innerHTML = SOLO.map(s => `<article class="card ${MARK[s.k][1]}" id="plano-${s.k}"><div class="ct"><span class="cn"><i aria-hidden="true">${MARK[s.k][0]}</i><span>${s.k === 'tiktok' ? s.c.replace(/o/g, '<span class="gl">o</span>') : s.c}</span></span><span class="cd">Início + canal</span></div><div class="cb"><span class="who">${s.t}</span><div class="pr"><span class="now">${brl(P.um)}</span>${CONFIG.fundadora ? `<s>de ${brl(PRECO.cheio.um)}</s>` : ''}</div><p>${s.d}</p><div class="add"><p>Opcionais na finalização da compra</p>${BUMPS.map(b => `<div><span>${b[0]}<small>${b[1]}</small><em>incluso no Três Canais</em></span><b>+ ${brl(b[2]).replace(',00', '')}</b></div>`).join('')}<div class="sum"><span>Este plano com os 4 opcionais</span><b>${brl(P.um + BT)}</b></div></div><a class="up" href="#plano-combo"><span>No <strong>FORJA SELLER · Três Canais</strong>, os 4 já vêm inclusos, junto com os 3 canais, por <strong>${brl(P.tres)}</strong>.</span><i>Ver o plano completo →</i></a><a class="go" data-buy="${s.k}" href="#planos">Começar ${s.pe}</a></div></article>`).join('');
+$('solo').innerHTML = SOLO.map(s => `<article class="card ${MARK[s.k][1]}" id="plano-${s.k}"><div class="ct"><span class="cn"><i aria-hidden="true">${MARK[s.k][0]}</i><span>${s.k === 'tiktok' ? s.c.replace(/o/g, '<span class="gl">o</span>') : s.c}</span></span><span class="cd">Início + canal</span></div><div class="cb"><span class="who">${s.t}</span><div class="pr"><span class="now">${brl(P.um)}</span>${CONFIG.fundadora ? `<s>de ${brl(PRECO.cheio.um)}</s>` : ''}</div><p>${s.d}</p><div class="add"><p>Opcionais na finalização da compra</p>${BUMPS.map(b => `<div><span>${b[0]}<small>${b[1]}</small><em>incluso no plano 3 canais</em></span><b>+ ${brl(b[2]).replace(',00', '')}</b></div>`).join('')}<div class="sum"><span>Este plano com os 4 opcionais</span><b>${brl(P.um + BT)}</b></div></div><a class="up" href="#plano-combo"><span>No <strong>FORJA SELLER · Três Canais</strong>, os 4 já vêm inclusos, junto com os 3 canais, por <strong>${brl(P.tres)}</strong>.</span><i>Ver o plano completo →</i></a><a class="go" data-buy="${s.k}" href="#planos">Começar ${s.pe}</a></div></article>`).join('');
 
 for (const a of document.querySelectorAll('[data-buy]')) { const url = CONFIG.checkout[a.dataset.buy]; if (url) a.href = url; }
 if (CONFIG.whatsapp) $('zap').href = CONFIG.whatsapp; else $('zap').removeAttribute('href');
