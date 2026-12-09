@@ -483,6 +483,22 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
 .add.dk div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:7px 0;border-top:1px solid #ffffff1a}
 .add.dk span{font:600 14px/1.25 Montserrat,sans-serif}.add.dk small{display:block;font-weight:500;font-size:12px;color:#A49D93}
 .add.dk b{font:400 22px/1 "Bebas Neue",sans-serif;color:var(--fag)}
+
+.card .add em{display:inline-block;margin-top:4px;font:600 10px Geist,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-style:normal;color:#3A7A33;background:#3A7A3314;border:1px solid #3A7A3340;padding:2px 6px;border-radius:2px}
+.c-tk .add em{color:#8BCB7D;background:#8BCB7D14;border-color:#8BCB7D40}
+.card .add .sum{border-top:1px solid currentColor;margin-top:4px;padding-top:10px}
+.card .add .sum span{font-weight:700}
+.card .add .sum b{font-size:26px}
+.card .up{grid-column:1/-1;display:block;margin-top:10px;padding:12px 14px;border-radius:4px;background:#151413;color:#F3F0EA;text-decoration:none;font:500 13.5px/1.45 Montserrat,sans-serif;border-left:4px solid #3A7A33}
+.c-tk .up{background:#F3F0EA;color:#151413}
+.card .up strong{color:#F08A3C;font-weight:700}
+.c-tk .up strong{color:#C42E25}
+.card .up i{display:block;margin-top:6px;font:600 11px Geist,sans-serif;letter-spacing:.12em;text-transform:uppercase;font-style:normal;color:#8BCB7D}
+.c-tk .up i{color:#3A7A33}
+.add.inc4 b{display:flex;flex-direction:column;align-items:flex-end;color:#8BCB7D!important;font-size:18px!important}
+.add.inc4 b s{font:500 12px Montserrat,sans-serif;color:#A49D93}
+.add.inc4 p{color:#8BCB7D!important}
+@media(min-width:961px){.combo{align-self:start;position:sticky;top:84px}}
 </style>
 </head>
 <body>
@@ -613,9 +629,9 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
 
     <article class="tile wide">
       <div>
-        <span class="pill">Adicional no pagamento · +R$ 27</span>
+        <span class="pill g">Incluso no Três Canais · +R$ 27 nos outros planos</span>
         <h3>Calculadoras de precificação</h3>
-        <p>Uma para cada canal, pronta para usar. Você coloca o custo do produto e vê na hora a taxa, o frete, o imposto, o lucro por venda e o preço mínimo para não ter prejuízo. Opcional: dá para adicionar na finalização da compra.</p>
+        <p>Uma para cada canal, pronta para usar. Você coloca o custo do produto e vê na hora a taxa, o frete, o imposto, o lucro por venda e o preço mínimo para não ter prejuízo. Vem inclusa no plano dos 3 canais. Nos outros planos, dá para adicionar na finalização da compra.</p>
       </div>
       <div class="st"><div class="glow"></div>
         <div class="lap" role="img" aria-label="Notebook mostrando a calculadora: sobram R$ 25,45 por venda na Shopee">
@@ -671,7 +687,7 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
           </div>
         </div></div>
       </div>
-      <div><span class="pill">Adicional no pagamento · +R$ 37</span><h3>FORJA IA</h3><p>15 aulas para fazer foto principal, foto de uso, infográfico e vídeo curto do produto com IA, dentro das regras de cada canal. Vem com biblioteca de prompts.</p></div>
+      <div><span class="pill g">Incluso no Três Canais · +R$ 37 nos outros planos</span><h3>FORJA IA</h3><p>15 aulas para fazer foto principal, foto de uso, infográfico e vídeo curto do produto com IA, dentro das regras de cada canal. Vem com biblioteca de prompts.</p></div>
     </article>
 
     <article class="tile">
@@ -705,7 +721,7 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
   <h2>Escolha<br><span class="r">como começar.</span></h2>
   <p class="lead mut" id="planLead">Um canal ou os três. Todo plano começa pelo Início, a base de quem vende: produto, fornecedor, preço e MEI.</p>
   <div class="plans">
-    <article class="combo">
+    <article class="combo" id="plano-combo">
       <span class="flag">Mais completo</span>
       <h3 style="font-size:clamp(26px,3vw,34px)">FORJA SELLER · Três Canais</h3>
       <div class="chs" aria-label="Os três canais"><span class="chn sh">Shopee</span><span class="chn tk">TikTok Shop</span><span class="chn ml">Mercado Livre</span></div>
@@ -715,28 +731,33 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
         <tr><td>FORJA SELLER · Shopee (Início + Shopee)</td><td>R$ 97,00</td></tr>
         <tr><td>FORJA SELLER · TikTok Shop (Início + TikTok Shop)</td><td>R$ 97,00</td></tr>
         <tr><td>FORJA SELLER · Mercado Livre (Início + Mercado Livre)</td><td>R$ 97,00</td></tr>
-        <tr class="t"><td>Os três separados</td><td><s>R$ 291,00</s></td></tr>
+        <tr><td>Calculadoras de precificação</td><td>R$ 27,00</td></tr>
+        <tr><td>FORJA IA</td><td>R$ 37,00</td></tr>
+        <tr><td>Lista de Fornecedores</td><td>R$ 37,00</td></tr>
+        <tr><td>Lista de Produtos</td><td>R$ 27,00</td></tr>
+        <tr class="t"><td>Tudo separado</td><td><s>R$ 419,00</s></td></tr>
       </tbody></table>
       <ul class="inc">
         <li>Início: produto, fornecedor, margem e MEI (26 aulas)</li>
         <li>Os cursos completos de Shopee, TikTok Shop e Mercado Livre (58 aulas)</li>
-                <li>Aulas práticas: o primeiro anúncio cadastrado do início ao fim</li>
+                <li>Calculadoras, FORJA IA, Lista de Fornecedores e Lista de Produtos inclusas</li>
+        <li>Aulas práticas: o primeiro anúncio cadastrado do início ao fim</li>
         <li>Rotina dos primeiros 30 dias em cada canal</li>
         <li>Acesso à comunidade do WhatsApp, com dicas exclusivas</li>
         <li>Live de encerramento ao vivo, para tirar dúvidas e ver os próximos passos</li>
       </ul>
-      <div class="add dk"><p>Opcionais na finalização da compra</p><div><span>Calculadoras de precificação<small>uma para cada canal</small></span><b>+ R$ 27</b></div><div><span>FORJA IA<small>fotos e vídeos do produto com IA</small></span><b>+ R$ 37</b></div></div>
+      <div class="add dk inc4"><p>Já vem incluso neste plano</p><div><span>Calculadoras de precificação<small>uma para cada canal</small></span><b><s>R$ 27</s>incluso</b></div><div><span>FORJA IA<small>fotos e vídeos do produto com IA</small></span><b><s>R$ 37</s>incluso</b></div><div><span>Lista de Fornecedores<small>atacados e fábricas no Brasil</small></span><b><s>R$ 37</s>incluso</b></div><div><span>Lista de Produtos<small>ideias para começar a vender</small></span><b><s>R$ 27</s>incluso</b></div></div>
       <a class="btn buy" style="width:100%" data-buy="combo" href="#planos">Quero os três canais</a>
     </article>
     <div class="solo" id="solo"></div>
   </div>
-  <p class="note">Pagamento único, acesso imediato depois da confirmação. Garantia de 7 dias. Na finalização da compra, você pode somar as calculadoras de precificação (R$ 27) e a FORJA IA (R$ 37). Os dois são opcionais. Shopee, TikTok Shop e Mercado Livre são marcas dos seus donos. A Forja não tem vínculo com elas: ensina a vender nelas.</p>
+  <p class="note">Pagamento único, acesso imediato depois da confirmação. Garantia de 7 dias. No plano dos 3 canais, as calculadoras, a FORJA IA e as listas de fornecedores e de produtos já vêm inclusas. Nos planos de um canal, elas são opcionais na finalização da compra. Shopee, TikTok Shop e Mercado Livre são marcas dos seus donos. A Forja não tem vínculo com elas: ensina a vender nelas.</p>
 </div></section>
 
 <section class="band" id="junto"><div class="wrap">
   <p class="eb">Calculadora</p>
   <h2>Faça a conta<br><span class="r">antes de começar.</span></h2>
-  <p class="lead mut">Uma amostra da calculadora da Shopee, que você pode adicionar na compra. Coloque o preço de venda, quanto o produto te custa e a embalagem.</p>
+  <p class="lead mut">Uma amostra da calculadora da Shopee, que vem inclusa no plano dos 3 canais. Coloque o preço de venda, quanto o produto te custa e a embalagem.</p>
   <div class="calc">
     <div>
       <div class="fl"><label for="cP">Preço de venda na Shopee</label><div class="in"><span>R$</span><input id="cP" inputmode="decimal" value="79,90"></div></div>
@@ -836,7 +857,9 @@ const SOLO = [
   {k: 'ml', c: 'Mercado Livre', pe: 'pelo Mercado Livre', t: 'O maior marketplace do Brasil', d: 'O Início + o curso do Mercado Livre: 45 aulas, cerca de 7h40. Busca, reputação, catálogo e Mercado Envios.'}
 ];
 const MARK = {shopee: ['S', 'c-sh'], tiktok: ['T', 'c-tk'], ml: ['M', 'c-ml']};
-$('solo').innerHTML = SOLO.map(s => `<article class="card ${MARK[s.k][1]}" id="plano-${s.k}"><div class="ct"><span class="cn"><i aria-hidden="true">${MARK[s.k][0]}</i><span>${s.k === 'tiktok' ? s.c.replace(/o/g, '<span class="gl">o</span>') : s.c}</span></span><span class="cd">Início + canal</span></div><div class="cb"><span class="who">${s.t}</span><div class="pr"><span class="now">${brl(P.um)}</span>${CONFIG.fundadora ? `<s>de ${brl(PRECO.cheio.um)}</s>` : ''}</div><p>${s.d}</p><div class="add"><p>Opcionais na finalização da compra</p><div><span>Calculadoras de precificação<small>uma para cada canal</small></span><b>+ R$ 27</b></div><div><span>FORJA IA<small>fotos e vídeos do produto com IA</small></span><b>+ R$ 37</b></div></div><a class="go" data-buy="${s.k}" href="#planos">Começar ${s.pe}</a></div></article>`).join('');
+const BUMPS = [['Calculadoras de precificação', 'uma para cada canal', 27], ['FORJA IA', 'fotos e vídeos do produto com IA', 37], ['Lista de Fornecedores', 'atacados e fábricas no Brasil', 37], ['Lista de Produtos', 'ideias para começar a vender', 27]];
+const BT = BUMPS.reduce((t, b) => t + b[2], 0);
+$('solo').innerHTML = SOLO.map(s => `<article class="card ${MARK[s.k][1]}" id="plano-${s.k}"><div class="ct"><span class="cn"><i aria-hidden="true">${MARK[s.k][0]}</i><span>${s.k === 'tiktok' ? s.c.replace(/o/g, '<span class="gl">o</span>') : s.c}</span></span><span class="cd">Início + canal</span></div><div class="cb"><span class="who">${s.t}</span><div class="pr"><span class="now">${brl(P.um)}</span>${CONFIG.fundadora ? `<s>de ${brl(PRECO.cheio.um)}</s>` : ''}</div><p>${s.d}</p><div class="add"><p>Opcionais na finalização da compra</p>${BUMPS.map(b => `<div><span>${b[0]}<small>${b[1]}</small><em>incluso no Três Canais</em></span><b>+ ${brl(b[2]).replace(',00', '')}</b></div>`).join('')}<div class="sum"><span>Este plano com os 4 opcionais</span><b>${brl(P.um + BT)}</b></div></div><a class="up" href="#plano-combo"><span>No <strong>FORJA SELLER · Três Canais</strong>, os 4 já vêm inclusos, junto com os 3 canais, por <strong>${brl(P.tres)}</strong>.</span><i>Ver o plano completo →</i></a><a class="go" data-buy="${s.k}" href="#planos">Começar ${s.pe}</a></div></article>`).join('');
 
 for (const a of document.querySelectorAll('[data-buy]')) { const url = CONFIG.checkout[a.dataset.buy]; if (url) a.href = url; }
 if (CONFIG.whatsapp) $('zap').href = CONFIG.whatsapp; else $('zap').removeAttribute('href');
