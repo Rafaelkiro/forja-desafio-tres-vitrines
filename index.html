@@ -499,6 +499,35 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
 .add.inc4 b s{font:500 12px Montserrat,sans-serif;color:#A49D93}
 .add.inc4 p{color:#8BCB7D!important}
 @media(min-width:961px){.combo{align-self:start;position:sticky;top:84px}}
+
+.card .kit{grid-column:1/-1;margin-top:14px;border-radius:6px;overflow:hidden;border:1px solid #15141318;background:#FBFAF7;color:#151413}
+.c-tk .kit{background:#121318;border-color:#2F3140;color:#fff}
+.kit .kh{display:flex;align-items:center;gap:5px;padding:8px 12px;background:#15141308;border-bottom:1px solid #15141314}
+.c-tk .kit .kh{background:#ffffff08;border-color:#ffffff14}
+.kit .kh i{width:7px;height:7px;border-radius:50%;background:#15141326}
+.c-tk .kit .kh i{background:#ffffff30}
+.kit .kh span{margin-left:6px;font:600 10.5px Geist,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.6}
+.kit .kh b{margin-left:auto;font:600 11.5px Geist,sans-serif;opacity:.8;white-space:nowrap}
+.kit .kr{display:grid;grid-template-columns:38px minmax(0,1fr);gap:10px;padding:10px 12px}
+.kit .kc{width:38px;height:38px;border-radius:4px;display:grid;place-items:center;font:600 12px Geist,sans-serif;background:#151413;color:#F3F0EA}
+.c-tk .kit .kc:not(.ch){background:#F3F0EA;color:#151413}
+.c-sh .kit .kc.ch{background:#EE4D2D;color:#fff}
+.c-tk .kit .kc.ch{background:#000;color:#fff;box-shadow:-2px -2px 0 #25F4EE,2px 2px 0 #FE2C55}
+.c-ml .kit .kc.ch{background:#FFE600;color:#2D3277}
+.kit .kt{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.kit .kt b{font:600 15px Geist,sans-serif;letter-spacing:-.01em}
+.kit .kt small{font:500 11.5px Montserrat,sans-serif;opacity:.6;white-space:nowrap}
+.kit .km{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.kit .km span{font:500 11.5px/1 Montserrat,sans-serif;padding:5px 7px;border-radius:3px;background:#1514130b;border:1px solid #15141314}
+.c-tk .kit .km span{background:#ffffff0d;border-color:#ffffff1a}
+.kit .kplus{height:0;position:relative;border-top:1px dashed #15141320;margin:0 12px}
+.c-tk .kit .kplus{border-color:#ffffff22}
+.kit .kplus{font-size:0}
+.kit .kk{display:flex;flex-wrap:wrap;gap:4px 14px;padding:9px 12px;border-top:1px solid #15141314;background:#3A7A330d}
+.c-tk .kit .kk{border-color:#ffffff14;background:#8BCB7D0d}
+.kit .kk span{font:600 11.5px Montserrat,sans-serif;color:#3A7A33;position:relative;padding-left:14px}
+.c-tk .kit .kk span{color:#8BCB7D}
+.kit .kk span::before{content:"";position:absolute;left:0;top:4px;width:7px;height:4px;border-left:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg)}
 </style>
 </head>
 <body>
@@ -852,14 +881,14 @@ $('barP').textContent = brl(P.tres);
 if (CONFIG.fundadora) $('heroTag').textContent = `Turma Fundadora · vendas até ${CONFIG.fundadoraAte}`;
 
 const SOLO = [
-  {k: 'shopee', c: 'Shopee', pe: 'pela Shopee', t: 'O começo mais simples', d: 'O Início + o curso da Shopee: 43 aulas, cerca de 7h20. Cadastro simples, e é por onde a maioria começa.'},
-  {k: 'tiktok', c: 'TikTok Shop', pe: 'pelo TikTok Shop', t: 'Para vender com vídeo', d: 'O Início + o curso do TikTok Shop: 48 aulas, cerca de 8 horas. Inclui vídeo de produto com o celular e a primeira live.'},
-  {k: 'ml', c: 'Mercado Livre', pe: 'pelo Mercado Livre', t: 'O maior marketplace do Brasil', d: 'O Início + o curso do Mercado Livre: 45 aulas, cerca de 7h40. Busca, reputação, catálogo e Mercado Envios.'}
+  {k: 'shopee', c: 'Shopee', pe: 'pela Shopee', t: 'O começo mais simples', g: 'sh', tot: '43 aulas · cerca de 7h20', d: 'Cadastro simples, e é por onde a maioria começa a vender.'},
+  {k: 'tiktok', c: 'TikTok Shop', pe: 'pelo TikTok Shop', t: 'Para vender com vídeo', g: 'tt', tot: '48 aulas · cerca de 8h', d: 'Inclui vídeo de produto gravado com o celular e a sua primeira live.'},
+  {k: 'ml', c: 'Mercado Livre', pe: 'pelo Mercado Livre', t: 'O maior marketplace do Brasil', g: 'ml', tot: '45 aulas · cerca de 7h40', d: 'Muita gente buscando produto todo dia. Você aprende busca, reputação e envio.'}
 ];
 const MARK = {shopee: ['S', 'c-sh'], tiktok: ['T', 'c-tk'], ml: ['M', 'c-ml']};
 const BUMPS = [['Calculadoras de precificação', 'uma para cada canal', 27], ['FORJA IA', 'fotos e vídeos do produto com IA', 37], ['Lista de Fornecedores', 'atacados e fábricas no Brasil', 37], ['Lista de Produtos', 'ideias para começar a vender', 27]];
 const BT = BUMPS.reduce((t, b) => t + b[2], 0);
-$('solo').innerHTML = SOLO.map(s => `<article class="card ${MARK[s.k][1]}" id="plano-${s.k}"><div class="ct"><span class="cn"><i aria-hidden="true">${MARK[s.k][0]}</i><span>${s.k === 'tiktok' ? s.c.replace(/o/g, '<span class="gl">o</span>') : s.c}</span></span><span class="cd">Início + canal</span></div><div class="cb"><span class="who">${s.t}</span><div class="pr"><span class="now">${brl(P.um)}</span>${CONFIG.fundadora ? `<s>de ${brl(PRECO.cheio.um)}</s>` : ''}</div><p>${s.d}</p><a class="up" href="#plano-combo"><span>Quer as calculadoras, a FORJA IA e as listas de fornecedores e de produtos? No <strong>FORJA SELLER · Três Canais</strong>, elas já vêm inclusas, junto com os 3 canais, por <strong>${brl(P.tres)}</strong>.</span><i>Ver o plano completo →</i></a><a class="go" data-buy="${s.k}" href="#planos">Começar ${s.pe}</a></div></article>`).join('');
+$('solo').innerHTML = SOLO.map(s => `<article class="card ${MARK[s.k][1]}" id="plano-${s.k}"><div class="ct"><span class="cn"><i aria-hidden="true">${MARK[s.k][0]}</i><span>${s.k === 'tiktok' ? s.c.replace(/o/g, '<span class="gl">o</span>') : s.c}</span></span><span class="cd">Início + canal</span></div><div class="cb"><span class="who">${s.t}</span><div class="pr"><span class="now">${brl(P.um)}</span>${CONFIG.fundadora ? `<s>de ${brl(PRECO.cheio.um)}</s>` : ''}</div><p>${s.d}</p><div class="kit" data-g="${s.g}" data-tot="${s.tot}"></div><a class="up" href="#plano-combo"><span>Quer as calculadoras, a FORJA IA e as listas de fornecedores e de produtos? No <strong>FORJA SELLER · Três Canais</strong>, elas já vêm inclusas, junto com os 3 canais, por <strong>${brl(P.tres)}</strong>.</span><i>Ver o plano completo →</i></a><a class="go" data-buy="${s.k}" href="#planos">Começar ${s.pe}</a></div></article>`).join('');
 
 for (const a of document.querySelectorAll('[data-buy]')) { const url = CONFIG.checkout[a.dataset.buy]; if (url) a.href = url; }
 if (CONFIG.whatsapp) $('zap').href = CONFIG.whatsapp; else $('zap').removeAttribute('href');
@@ -906,6 +935,12 @@ const showGrade = i => {
 $('gTabs').innerHTML = GRADE.map((g, i) => `<button type="button" role="tab" class="${g.x}" data-i="${i}">${g.n}</button>`).join('');
 $('gTabs').addEventListener('click', e => { const b = e.target.closest('button[data-i]'); if (b) showGrade(+b.dataset.i); });
 showGrade(0);
+const modName = n => n.replace(/ (a|o) (Shopee|TikTok Shop|Mercado Livre)$/, '');
+const kitRow = (g, code, cls) => `<div class="kr"><span class="kc ${cls}">${code}</span><div><div class="kt"><b>${g.n}</b><small>${g.h.split(' · ').slice(0, 2).join(' · ')}</small></div><div class="km">${g.m.filter(m => !m[0].endsWith('0')).map(m => `<span>${modName(m[1])}</span>`).join('')}</div></div></div>`;
+for (const el of document.querySelectorAll('.kit[data-g]')) {
+  const g = GRADE.find(x => x.k === el.dataset.g), ini = GRADE[0];
+  el.innerHTML = `<div class="kh"><i></i><i></i><i></i><span>O que você leva</span><b>${el.dataset.tot}</b></div>${kitRow(ini, 'IN', '')}<div class="kplus">+</div>${kitRow(g, g.m[0][0].slice(0, 2), 'ch')}<div class="kk"><span>Aula prática: o 1º anúncio do início ao fim</span><span>Rotina dos primeiros 30 dias</span><span>Garantia de 7 dias</span></div>`;
+}
 
 const FAQ = [
   ['Isso é golpe?', 'Não. Você abre a sua própria loja nos marketplaces oficiais, no seu nome, e o dinheiro das vendas cai na sua conta. A gente ensina o caminho e não promete renda.'],
