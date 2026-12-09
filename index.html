@@ -605,6 +605,14 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
 .gtabs button{display:inline-flex;align-items:center;gap:8px}
 .gtabs button .pb.ic{box-shadow:0 0 0 1px #ffffff40}
 </style>
+<!-- Meta Pixel: PIXEL - FORJA SELLER -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1687166976193415');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1687166976193415&ev=PageView&noscript=1" alt=""></noscript>
+<!-- fim do Meta Pixel -->
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -947,6 +955,19 @@ $('ptab').innerHTML = PLANOS.map(p => {
 }).join('');
 
 for (const a of document.querySelectorAll('[data-buy]')) { const url = CONFIG.checkout[a.dataset.buy]; if (url) a.href = url; }
+/* Meta Pixel: eventos da página */
+const px = (ev, data) => { if (window.fbq) fbq('track', ev, data); };
+const PLANO_NOME = {combo: 'FORJA SELLER · Três Canais', shopee: 'FORJA SELLER · Shopee', tiktok: 'FORJA SELLER · TikTok Shop', ml: 'FORJA SELLER · Mercado Livre'};
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-buy]');
+  if (!a) return;
+  const k = a.dataset.buy;
+  px('InitiateCheckout', {content_name: PLANO_NOME[k], content_ids: [k], content_type: 'product', value: k === 'combo' ? P.tres : P.um, currency: 'BRL', num_items: 1});
+});
+if ('IntersectionObserver' in window) {
+  let seen = false;
+  new IntersectionObserver((es, o) => { if (!seen && es.some(x => x.isIntersecting)) { seen = true; o.disconnect(); px('ViewContent', {content_name: 'Planos FORJA SELLER', content_type: 'product', content_ids: ['combo', 'shopee', 'tiktok', 'ml'], currency: 'BRL', value: P.tres}); } }, {threshold: .3}).observe($('planos'));
+}
 if (CONFIG.whatsapp) $('zap').href = CONFIG.whatsapp; else $('zap').removeAttribute('href');
 
 $('calGrid').innerHTML = ['S','T','Q','Q','S','S','D'].map(d => `<span class="wk">${d}</span>`).join('') + Array.from({length: 28}, (_, i) => `<span class="${i < 9 ? 'ok' : i === 9 ? 'hj' : ''}">${i < 9 ? '✓' : i + 1}</span>`).join('');
@@ -1026,7 +1047,7 @@ const quiz = () => {
   $('qP').textContent = REC[k][2];
   $('qX').textContent = ans.exp === 'nunca' ? 'Como você nunca vendeu, comece pela trilha "começando do zero" do Início.' : ans.exp === 'vendo' ? 'Como você já vende, pode pular direto para Fornecedor e Margem e ir para o seu canal.' : 'Desta vez com a ordem certa: produto, preço e loja, uma aula curta de cada vez.';
   const solo = k !== 'combo' ? `<a class="btn buy" data-buy="${k}" href="${CONFIG.checkout[k] || '#plano-' + k}">Começar ${REC[k][1]} · ${brl(P.um)}</a>` : '';
-  $('qC').innerHTML = solo + `<a class="btn ${k === 'combo' ? 'buy' : 'ghost'}" style="${k === 'combo' ? '' : 'border-color:var(--ink)'}" href="${CONFIG.checkout.combo || '#planos'}">${k === 'combo' ? 'Quero os três' : 'Ou os três'} · ${brl(P.tres)}</a>`;
+  $('qC').innerHTML = solo + `<a data-buy="combo" class="btn ${k === 'combo' ? 'buy' : 'ghost'}" style="${k === 'combo' ? '' : 'border-color:var(--ink)'}" href="${CONFIG.checkout.combo || '#planos'}">${k === 'combo' ? 'Quero os três' : 'Ou os três'} · ${brl(P.tres)}</a>`;
 };
 $('quiz').addEventListener('click', e => {
   const b = e.target.closest('button[data-v]'); if (!b) return;
