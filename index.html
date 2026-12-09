@@ -528,6 +528,33 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
 .kit .kk span{font:600 11.5px Montserrat,sans-serif;color:#3A7A33;position:relative;padding-left:14px}
 .c-tk .kit .kk span{color:#8BCB7D}
 .kit .kk span::before{content:"";position:absolute;left:0;top:4px;width:7px;height:4px;border-left:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg)}
+
+.ptab{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:34px;align-items:start}
+.pt{background:#fff;border:1px solid #15141317;border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.pt.top{border-color:#151413;box-shadow:0 18px 40px -28px #15141366}
+.pt .ph1{display:flex;align-items:center;gap:9px;padding:22px 22px 0}
+.pt h3{font:600 17px/1.2 Geist,sans-serif;letter-spacing:-.01em;margin:0}
+.pt .pm{flex:none;width:24px;height:24px;border-radius:5px;display:grid;place-items:center;font:700 12px Geist,sans-serif}
+.m-sh{background:#EE4D2D;color:#fff}.m-tk{background:#000;color:#fff;box-shadow:-1.5px -1.5px 0 #25F4EE,1.5px 1.5px 0 #FE2C55}.m-ml{background:#FFE600;color:#2D3277}.m-3{background:var(--brasa);color:#fff}
+.pt .pop{margin-left:auto;font:600 11px Geist,sans-serif;background:var(--fag);color:#fff;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.pt .pp{display:flex;align-items:baseline;gap:8px;padding:18px 22px 0}
+.pt .pp s{font:500 17px Geist,sans-serif;color:var(--mut)}
+.pt .pp b{font:600 36px/1 Geist,sans-serif;letter-spacing:-.03em}
+.pt .psub{font:500 12.5px/1.5 Montserrat,sans-serif;color:var(--mut);margin:8px 22px 0;min-height:38px}
+.pt .pbtn{margin:18px 22px 22px;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:8px;border:1px solid #15141333;color:var(--ink);text-decoration:none;font:600 14px Geist,sans-serif;transition:.15s}
+.pt .pbtn:hover{border-color:var(--ink)}
+.pt.top .pbtn{background:var(--verde);border-color:var(--verde);color:#fff}
+.pt.top .pbtn:hover{filter:brightness(1.08)}
+.pt .pl{background:#F7F5F1;border-top:1px solid #15141310;padding:18px 22px 22px;flex:1}
+.pt .ptot{font:600 11px Geist,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin:0 0 12px}
+.pt ul{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.pt li{position:relative;padding-left:24px;font:500 14px/1.4 Montserrat,sans-serif;color:var(--ink)}
+.pt li::before{content:"";position:absolute;left:3px;top:4px;width:10px;height:5px;border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(-45deg)}
+.pt li em{display:block;font-style:normal;font-size:11.5px;font-weight:600;color:var(--verde)}
+.pt li em s{color:var(--mut);font-weight:500;margin-right:3px}
+.pt .pft{margin:14px 0 0;font:500 13.5px Montserrat,sans-serif;color:var(--mut)}
+@media(max-width:1100px){.ptab{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.ptab{grid-template-columns:minmax(0,1fr)}.pt.top{order:-1}}
 </style>
 </head>
 <body>
@@ -749,37 +776,7 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
   <p class="eb">Planos</p>
   <h2>Escolha<br><span class="r">como começar.</span></h2>
   <p class="lead mut" id="planLead">Um canal ou os três. Todo plano começa pelo Início, a base de quem vende: produto, fornecedor, preço e MEI.</p>
-  <div class="plans">
-    <article class="combo" id="plano-combo">
-      <span class="flag">Mais completo</span>
-      <h3 style="font-size:clamp(26px,3vw,34px)">FORJA SELLER · Três Canais</h3>
-      <div class="chs" aria-label="Os três canais"><span class="chn sh">Shopee</span><span class="chn tk">TikTok Shop</span><span class="chn ml">Mercado Livre</span></div>
-      <p style="color:#CFC8BE;margin-top:8px">Faça o Início uma vez e abra a sua loja nos três maiores marketplaces do Brasil. <b style="color:var(--fag)">84 aulas</b>, cerca de 14 horas, no seu ritmo.</p>
-      <div class="price"><span class="now" id="pCombo"></span><s id="pComboOld"></s><span class="par" id="pComboPar"></span></div>
-      <table class="anc"><tbody>
-        <tr><td>FORJA SELLER · Shopee (Início + Shopee)</td><td>R$ 97,00</td></tr>
-        <tr><td>FORJA SELLER · TikTok Shop (Início + TikTok Shop)</td><td>R$ 97,00</td></tr>
-        <tr><td>FORJA SELLER · Mercado Livre (Início + Mercado Livre)</td><td>R$ 97,00</td></tr>
-        <tr><td>Calculadoras de precificação</td><td>R$ 27,00</td></tr>
-        <tr><td>FORJA IA</td><td>R$ 37,00</td></tr>
-        <tr><td>Lista de Fornecedores</td><td>R$ 37,00</td></tr>
-        <tr><td>Lista de Produtos</td><td>R$ 27,00</td></tr>
-        <tr class="t"><td>Tudo separado</td><td><s>R$ 419,00</s></td></tr>
-      </tbody></table>
-      <ul class="inc">
-        <li>Início: produto, fornecedor, margem e MEI (26 aulas)</li>
-        <li>Os cursos completos de Shopee, TikTok Shop e Mercado Livre (58 aulas)</li>
-                <li>Calculadoras, FORJA IA, Lista de Fornecedores e Lista de Produtos inclusas</li>
-        <li>Aulas práticas: o primeiro anúncio cadastrado do início ao fim</li>
-        <li>Rotina dos primeiros 30 dias em cada canal</li>
-        <li>Acesso à comunidade do WhatsApp, com dicas exclusivas</li>
-        <li>Live de encerramento ao vivo, para tirar dúvidas e ver os próximos passos</li>
-      </ul>
-      <div class="add dk inc4"><p>Já vem incluso neste plano</p><div><span>Calculadoras de precificação<small>uma para cada canal</small></span><b><s>R$ 27</s>incluso</b></div><div><span>FORJA IA<small>fotos e vídeos do produto com IA</small></span><b><s>R$ 37</s>incluso</b></div><div><span>Lista de Fornecedores<small>atacados e fábricas no Brasil</small></span><b><s>R$ 37</s>incluso</b></div><div><span>Lista de Produtos<small>ideias para começar a vender</small></span><b><s>R$ 27</s>incluso</b></div></div>
-      <a class="btn buy" style="width:100%" data-buy="combo" href="#planos">Quero os três canais</a>
-    </article>
-    <div class="solo" id="solo"></div>
-  </div>
+  <div class="ptab" id="ptab"></div>
   <p class="note">Pagamento único, acesso imediato depois da confirmação. Garantia de 7 dias. No plano dos 3 canais, as calculadoras, a FORJA IA e as listas de fornecedores e de produtos já vêm inclusas. Shopee, TikTok Shop e Mercado Livre são marcas dos seus donos. A Forja não tem vínculo com elas: ensina a vender nelas.</p>
 </div></section>
 
@@ -874,9 +871,6 @@ const $ = id => document.getElementById(id);
 const brl = v => v.toLocaleString('pt-BR', {style: 'currency', currency: 'BRL'});
 const P = CONFIG.fundadora ? PRECO.fundadora : PRECO.cheio;
 
-$('pCombo').textContent = brl(P.tres);
-$('pComboOld').textContent = CONFIG.fundadora ? `de ${brl(PRECO.cheio.tres)}` : '';
-$('pComboPar').textContent = 'Ou em até 12 vezes no cartão.';
 $('barP').textContent = brl(P.tres);
 
 
@@ -888,7 +882,20 @@ const SOLO = [
 const MARK = {shopee: ['S', 'c-sh'], tiktok: ['T', 'c-tk'], ml: ['M', 'c-ml']};
 const BUMPS = [['Calculadoras de precificação', 'uma para cada canal', 27], ['FORJA IA', 'fotos e vídeos do produto com IA', 37], ['Lista de Fornecedores', 'atacados e fábricas no Brasil', 37], ['Lista de Produtos', 'ideias para começar a vender', 27]];
 const BT = BUMPS.reduce((t, b) => t + b[2], 0);
-$('solo').innerHTML = SOLO.map(s => `<article class="card ${MARK[s.k][1]}" id="plano-${s.k}"><div class="ct"><span class="cn"><i aria-hidden="true">${MARK[s.k][0]}</i><span>${s.k === 'tiktok' ? s.c.replace(/o/g, '<span class="gl">o</span>') : s.c}</span></span><span class="cd">Início + canal</span></div><div class="cb"><span class="who">${s.t}</span><div class="pr"><span class="now">${brl(P.um)}</span>${CONFIG.fundadora ? `<s>de ${brl(PRECO.cheio.um)}</s>` : ''}</div><p>${s.d}</p><div class="kit" data-g="${s.g}" data-tot="${s.tot}"></div><a class="up" href="#plano-combo"><span>Quer as calculadoras, a FORJA IA e as listas de fornecedores e de produtos? No <strong>FORJA SELLER · Três Canais</strong>, elas já vêm inclusas, junto com os 3 canais, por <strong>${brl(P.tres)}</strong>.</span><i>Ver o plano completo →</i></a><a class="go" data-buy="${s.k}" href="#planos">Começar ${s.pe}</a></div></article>`).join('');
+const PLANOS = [
+  {k: 'shopee', n: 'Shopee', m: ['S', 'm-sh'], tot: '43 aulas · cerca de 7h20', b: 'Começar pela Shopee', it: ['Início: 26 aulas', 'Curso Shopee: 17 aulas', 'Loja aberta no Seller Centre, passo a passo', 'Aula prática: o 1º anúncio do início ao fim', 'Rotina dos primeiros 30 dias'], ft: 'Garantia de 7 dias'},
+  {k: 'tiktok', n: 'TikTok Shop', m: ['T', 'm-tk'], tot: '48 aulas · cerca de 8h', b: 'Começar pelo TikTok Shop', it: ['Início: 26 aulas', 'Curso TikTok Shop: 22 aulas', 'Vídeo de produto com o celular e a 1ª live', 'Aula prática: o 1º anúncio do início ao fim', 'Rotina dos primeiros 30 dias'], ft: 'Garantia de 7 dias'},
+  {k: 'ml', n: 'Mercado Livre', m: ['M', 'm-ml'], tot: '45 aulas · cerca de 7h40', b: 'Começar pelo Mercado Livre', it: ['Início: 26 aulas', 'Curso Mercado Livre: 19 aulas', 'Reputação, catálogo e Mercado Envios', 'Aula prática: o 1º anúncio do início ao fim', 'Rotina dos primeiros 30 dias'], ft: 'Garantia de 7 dias'},
+  {k: 'combo', n: 'Três Canais', m: ['3', 'm-3'], tot: '84 aulas · cerca de 14h', b: 'Quero os três canais', top: true, it: ['Início + os cursos dos 3 canais', 'Calculadoras de precificação <em>R$ 27</em>', 'FORJA IA <em>R$ 37</em>', 'Lista de Fornecedores <em>R$ 37</em>', 'Lista de Produtos <em>R$ 27</em>', 'Comunidade no WhatsApp', 'Live de encerramento ao vivo'], ft: 'Tudo dos planos de um canal'}
+];
+$('ptab').innerHTML = PLANOS.map(p => {
+  const now = p.top ? P.tres : P.um, old = p.top ? PRECO.cheio.tres : PRECO.cheio.um;
+  return `<article class="pt${p.top ? ' top' : ''}" id="plano-${p.k}"><div class="ph1"><span class="pm ${p.m[1]}">${p.m[0]}</span><h3>${p.n}</h3>${p.top ? '<span class="pop">Mais completo</span>' : ''}</div>
+  <div class="pp">${CONFIG.fundadora ? `<s>${brl(old).replace(',00', '')}</s>` : ''}<b>${brl(now).replace(',00', '')}</b></div>
+  <p class="psub">${p.top ? `${brl(3 * P.um + 128).replace(',00', '')} se comprar tudo separado` : 'Início + o curso do canal'}<br>pagamento único · ou 12x no cartão</p>
+  <a class="pbtn" data-buy="${p.k}" href="#planos">${p.b}</a>
+  <div class="pl"><p class="ptot">${p.tot}</p><ul>${p.it.map(t => `<li>${t.replace(/<em>(.*)<\/em>/, '<em><s>$1</s> incluso</em>')}</li>`).join('')}</ul><p class="pft">+ ${p.ft}</p></div></article>`;
+}).join('');
 
 for (const a of document.querySelectorAll('[data-buy]')) { const url = CONFIG.checkout[a.dataset.buy]; if (url) a.href = url; }
 if (CONFIG.whatsapp) $('zap').href = CONFIG.whatsapp; else $('zap').removeAttribute('href');
