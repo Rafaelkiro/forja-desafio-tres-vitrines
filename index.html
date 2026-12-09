@@ -573,6 +573,8 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
 .pt.top{position:relative;overflow:visible}
 .pt.top .pl{border-radius:0 0 9px 9px}
 .pt .pop{position:absolute;top:-11px;right:18px;padding:5px 10px;font-size:11px}
+.pbs{display:flex;flex:none;gap:5px}
+.pbs .pb{width:36px!important;height:36px!important}
 </style>
 </head>
 <body>
@@ -908,7 +910,7 @@ const PLANOS = [
 ];
 $('ptab').innerHTML = PLANOS.map(p => {
   const now = p.top ? P.tres : P.um, old = p.top ? PRECO.cheio.tres : PRECO.cheio.um;
-  return `<article class="pt${p.top ? ' top' : ''}" id="plano-${p.k}"><div class="ph1"><span class="pb ${p.lg ? 'pb' + p.lg.slice(2) : 'pb-3'}" aria-hidden="true">${p.lg ? '' : '3'}</span><h3>${p.n}</h3>${p.top ? '<span class="pop">Mais completo</span>' : ''}</div>
+  return `<article class="pt${p.top ? ' top' : ''}" id="plano-${p.k}"><div class="ph1">${p.lg ? `<span class="pb pb${p.lg.slice(2)}" aria-hidden="true"></span>` : '<span class="pbs" aria-hidden="true"><span class="pb pb-sh"></span><span class="pb pb-tk"></span><span class="pb pb-ml"></span></span>'}<h3>${p.n}</h3>${p.top ? '<span class="pop">Mais completo</span>' : ''}</div>
   <div class="pp">${CONFIG.fundadora ? `<s>${brl(old).replace(',00', '')}</s>` : ''}<b>${brl(now).replace(',00', '')}</b></div>
   <p class="psub">${p.top ? `${brl(3 * P.um + 128).replace(',00', '')} se comprar tudo separado` : 'Início + o curso do canal'}<br>pagamento único · ou 12x no cartão</p>
   <a class="pbtn" data-buy="${p.k}" href="#planos">${p.b}</a>
