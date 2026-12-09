@@ -589,6 +589,21 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
 .truth .box h3{display:flex!important;align-items:center!important;flex-wrap:wrap;gap:6px 12px;justify-content:flex-start!important}
 .truth .box h3 .sp{flex-basis:100%;order:3;margin:2px 0 4px}
 .tpb{width:36px;height:36px;border-radius:50%;background:#F3F0EA center/58% no-repeat;flex:none;box-shadow:inset 0 0 0 1px #15141314}
+
+.pb.ic{display:inline-block;flex:none;width:30px;height:30px;border-radius:50%;background-color:#F3F0EA;background-position:center;background-size:58%;background-repeat:no-repeat;box-shadow:inset 0 0 0 1px #15141314;vertical-align:middle}
+.pb.ic.s{width:20px;height:20px}
+.pb-ml.ic{background-size:cover!important}
+.d3i{display:flex;gap:6px}
+.tb span{display:inline-flex;align-items:center;gap:5px}
+.tb{flex-wrap:nowrap!important;gap:4px!important}
+.tb span{gap:4px!important;padding:3px 5px 3px 3px!important;font-size:.74em!important}
+.tb .pb.ic.s{width:17px;height:17px;background-color:#fff;background-size:68%}
+.qic{display:inline-flex;gap:6px;margin-right:12px;vertical-align:middle}
+.qres h3 .pb.ic{width:40px;height:40px}
+.qic.s{margin-right:8px;gap:3px}
+.opts button{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.gtabs button{display:inline-flex;align-items:center;gap:8px}
+.gtabs button .pb.ic{box-shadow:0 0 0 1px #ffffff40}
 </style>
 </head>
 <body>
@@ -645,7 +660,7 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
   </div>
   <div class="proof">
     <div class="pf"><strong><em>84</em> aulas</strong><span>De 5 a 15 minutos cada, na ordem certa, no plano completo.</span><div class="viz"><div class="tk10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
-    <div class="pf"><strong><em>3</em> lojas</strong><span>Abertas passo a passo, uma em cada canal, no seu nome.</span><div class="viz"><b class="d3 sh">Shopee</b><b class="d3 tk">TikTok</b><b class="d3 ml">Mercado Livre</b></div></div>
+    <div class="pf"><strong><em>3</em> lojas</strong><span>Abertas passo a passo, uma em cada canal, no seu nome.</span><div class="viz"><span class="d3i"><span class="pb pb-sh ic" aria-hidden="true"></span><span class="pb pb-tk ic" aria-hidden="true"></span><span class="pb pb-ml ic" aria-hidden="true"></span></span></div></div>
     <div class="pf"><strong><em>7</em> dias</strong><span>De garantia incondicional, mais a garantia de processo.</span><div class="viz"><b class="tg no">comprar no escuro</b><b class="tg">risco zero</b></div></div>
     <div class="pf"><strong>A <em>1ª</em> venda</strong><span>Envio, atendimento e reputação até ela chegar, e depois dela.</span><div class="viz"><b class="tg no">improviso</b><b class="tg">rotina de 30 dias</b></div></div>
   </div>
@@ -689,8 +704,8 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
   <div class="quiz">
     <div id="quiz">
       <div class="q" data-q="exp"><p>Você já vendeu alguma coisa pela internet?</p><div class="opts"><button type="button" data-v="nunca">Nunca</button><button type="button" data-v="tentei">Já tentei</button><button type="button" data-v="vendo">Já vendo</button></div></div>
-      <div class="q" data-q="seg"><p>Você tem perfil com seguidores?</p><div class="opts"><button type="button" data-v="zero">Começo do zero</button><button type="button" data-v="insta">Tenho no Instagram</button><button type="button" data-v="tiktok">Tenho no TikTok</button></div></div>
-      <div class="q" data-q="obj"><p>O que você quer primeiro?</p><div class="opts"><button type="button" data-v="rapido">A primeira venda logo</button><button type="button" data-v="alcance">Vender com vídeo</button><button type="button" data-v="todos">Estar nos três</button></div></div>
+      <div class="q" data-q="seg"><p>Você tem perfil com seguidores?</p><div class="opts"><button type="button" data-v="zero">Começo do zero</button><button type="button" data-v="insta">Tenho no Instagram</button><button type="button" data-v="tiktok"><span class="pb pb-tk ic s" aria-hidden="true"></span>Tenho no TikTok</button></div></div>
+      <div class="q" data-q="obj"><p>O que você quer primeiro?</p><div class="opts"><button type="button" data-v="rapido">A primeira venda logo</button><button type="button" data-v="alcance">Vender com vídeo</button><button type="button" data-v="todos"><span class="qic s"><span class="pb pb-sh ic s" aria-hidden="true"></span><span class="pb pb-tk ic s" aria-hidden="true"></span><span class="pb pb-ml ic s" aria-hidden="true"></span></span>Estar nos três</button></div></div>
     </div>
     <div class="qres" aria-live="polite">
       <span class="k" id="qK">Responda as perguntas ao lado</span>
@@ -727,7 +742,7 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
         <div class="lap" role="img" aria-label="Notebook mostrando a calculadora: sobram R$ 25,45 por venda na Shopee">
           <div class="lscr"><div class="mcalc">
             <div class="side">
-              <div class="tb"><span class="on">Shopee</span><span>TikTok Shop</span><span>Mercado Livre</span></div>
+              <div class="tb"><span class="on"><span class="pb pb-sh ic s" aria-hidden="true"></span>Shopee</span><span><span class="pb pb-tk ic s" aria-hidden="true"></span>TikTok Shop</span><span><span class="pb pb-ml ic s" aria-hidden="true"></span>Mercado Livre</span></div>
               <div class="f"><i>Preço de venda</i><b>R$ 89,90</b></div>
               <div class="f"><i>Quanto o produto custa</i><b>R$ 28,00</b></div>
               <div class="f"><i>Anúncio por venda</i><b>R$ 4,00</b></div>
@@ -973,7 +988,7 @@ const showGrade = i => {
   $('gMods').className = 'gmods ' + g.x;
   $('gMods').innerHTML = `<p class="gh">${g.h}</p>` + g.m.map((m, j) => `<details${j === 0 ? ' open' : ''}><summary><span class="mc">${m[0]}</span><span class="mt">${m[1]}</span><span class="ml">${m[2].length} aulas</span></summary><ol>${m[2].map((a, n) => `<li><span class="lc">${m[0]}.${n + (m[0].endsWith('0') ? 1 : 1)}</span><span class="la">${a[2] ? '<b class="pr">Prática</b>' : ''}${a[0].replace(/^Prática: /, '')}</span><span class="lm">${a[1]} min</span></li>`).join('')}</ol></details>`).join('');
 };
-$('gTabs').innerHTML = GRADE.map((g, i) => `<button type="button" role="tab" class="${g.x}" data-i="${i}">${g.n}</button>`).join('');
+$('gTabs').innerHTML = GRADE.map((g, i) => `<button type="button" role="tab" class="${g.x}" data-i="${i}">${g.x ? `<span class="pb pb-${g.x.slice(2)} ic s" aria-hidden="true"></span>` : ''}${g.n}</button>`).join('');
 $('gTabs').addEventListener('click', e => { const b = e.target.closest('button[data-i]'); if (b) showGrade(+b.dataset.i); });
 showGrade(0);
 const modName = n => n.replace(/ (a|o) (Shopee|TikTok Shop|Mercado Livre)$/, '');
@@ -1007,7 +1022,7 @@ const quiz = () => {
   if (!ans.seg || !ans.obj) { $('qK').textContent = `Faltam ${(!ans.exp ? 1 : 0) + (!ans.seg ? 1 : 0) + (!ans.obj ? 1 : 0)} respostas`; return; }
   const k = ans.obj === 'todos' ? 'combo' : (ans.obj === 'alcance' || ans.seg === 'tiktok') ? 'tiktok' : ans.exp === 'vendo' ? 'ml' : 'shopee';
   $('qK').textContent = 'Seu canal para começar';
-  $('qT').textContent = REC[k][0];
+  $('qT').innerHTML = `<span class="qic">${(k === 'combo' ? ['sh', 'tk', 'ml'] : [{shopee: 'sh', tiktok: 'tk', ml: 'ml'}[k]]).map(x => `<span class="pb pb-${x} ic" aria-hidden="true"></span>`).join('')}</span>${REC[k][0]}`;
   $('qP').textContent = REC[k][2];
   $('qX').textContent = ans.exp === 'nunca' ? 'Como você nunca vendeu, comece pela trilha "começando do zero" do Início.' : ans.exp === 'vendo' ? 'Como você já vende, pode pular direto para Fornecedor e Margem e ir para o seu canal.' : 'Desta vez com a ordem certa: produto, preço e loja, uma aula curta de cada vez.';
   const solo = k !== 'combo' ? `<a class="btn buy" data-buy="${k}" href="${CONFIG.checkout[k] || '#plano-' + k}">Começar ${REC[k][1]} · ${brl(P.um)}</a>` : '';
