@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Desafio Três Vitrines</title>
-<meta name="claude:search" content="Página de vendas do Desafio Três Vitrines da Forja, com telas ilustrativas dos entregáveis: um desafio de 10 dias para começar a vender na Shopee, no TikTok Shop e no Mercado Livre como afiliado, sem estoque e sem CNPJ, com vídeos sem rosto feitos com IA. Tem quiz para descobrir o canal, a grade dos dias, os quatro planos com preço, uma calculadora de comissão ao vivo, o caminho depois do desafio, garantia e perguntas frequentes. Visual escuro cor de carvão, vermelho brasa e creme.">
+<title>FORJA SELLER</title>
+<meta name="claude:search" content="Página de vendas do FORJA SELLER, curso da Forja que leva do zero à primeira venda na Shopee, no TikTok Shop e no Mercado Livre: escolher produto e fornecedor, calcular o preço com taxas, abrir o MEI, abrir a loja, cadastrar o anúncio, enviar e atender. Tem quiz para descobrir o canal, a grade completa de módulos e aulas, telas ilustrativas dos materiais, os quatro planos com preço, uma calculadora de lucro ao vivo, o caminho até a escala, garantia e perguntas frequentes. Visual escuro cor de carvão, vermelho brasa e creme, no estilo do site da Forja.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Geist:wght@500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -439,6 +439,33 @@ footer{background:var(--coal);border-top:1px solid #ffffff10;background-image:no
 @media(max-width:960px){.mech .box{border-right:0;border-bottom:1px solid var(--line)}.mech .box:last-child{border-bottom:0}.pf{border-right:0;border-bottom:1px solid #ffffff1a;padding-left:0}.proof{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:24px}}
 .bar .btn{white-space:nowrap}
 section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
+
+.gtabs{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 18px}
+.gtabs button{font:600 12px Geist,sans-serif;letter-spacing:.12em;text-transform:uppercase;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #15141326;background:transparent;color:var(--ink);cursor:pointer}
+.gtabs button[aria-selected=true]{background:var(--coal);color:var(--creme);border-color:var(--coal)}
+.gtabs button.x-sh[aria-selected=true]{background:#EE4D2D;border-color:#EE4D2D;color:#fff}
+.gtabs button.x-tk[aria-selected=true]{background:#000;border-color:#000;color:#fff}
+.gtabs button.x-ml[aria-selected=true]{background:#FFE600;border-color:#FFE600;color:#2D3277}
+.gmods{max-width:900px;border-top:1px solid #15141326}
+.gmods .gh{font:600 12px Geist,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:14px 0 4px}
+.gmods details{border-bottom:1px solid #15141326}
+.gmods summary{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:18px 40px 18px 0}
+.gmods summary::after{top:16px}
+.gmods .mc{font:600 12px Geist,sans-serif;letter-spacing:.06em;background:var(--coal);color:var(--creme);padding:4px 8px;border-radius:2px}
+.gmods.x-sh .mc{background:#EE4D2D;color:#fff}.gmods.x-tk .mc{background:#000}.gmods.x-ml .mc{background:#FFE600;color:#2D3277}
+.gmods .mt{font:600 20px/1.2 Geist,sans-serif;letter-spacing:-.02em}
+.gmods .ml{font:500 13px Montserrat,sans-serif;color:var(--mut);white-space:nowrap}
+.gmods ol{list-style:none;padding:0 0 16px;margin:0}
+.gmods li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;padding:9px 0;border-top:1px dashed #15141318;font-size:15px;align-items:baseline}
+.gmods .lc{font:600 12px Geist,sans-serif;color:var(--mut)}
+.gmods .lm{font:600 13px Geist,sans-serif;color:var(--mut);white-space:nowrap}
+.gmods .pr{font:600 10.5px Geist,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--brasa);padding:2px 6px;border-radius:2px;margin-right:8px;vertical-align:2px}
+.lq.am .mn{width:46px;height:46px;border-radius:6px;display:grid;place-items:center;background:var(--coal);color:var(--creme);font:600 12px Geist,sans-serif;font-style:normal}
+.lq.am .mn.on{background:var(--brasa)}
+.lq.am em{color:var(--verde)}
+.lq.am em.now{color:var(--brasa)}
+.iaimg{width:100%;height:120px;border-radius:8px;margin-top:8px}
+@media(max-width:640px){.gmods summary{grid-template-columns:auto minmax(0,1fr)}.gmods .ml{display:none}.gmods .mt{font-size:17px}.gmods li{grid-template-columns:44px minmax(0,1fr);font-size:14px}.gmods .lm{grid-column:2}}
 </style>
 </head>
 <body>
@@ -463,21 +490,21 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
 
 <nav aria-label="Principal"><div class="wrap">
   <a class="logo" href="#topo" aria-label="forja">forja<i></i></a>
-  <div class="links"><a href="#como">Como funciona</a><a href="#canal">Seu canal</a><a href="#dias">Os 10 dias</a><a href="#recebe">O que você recebe</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a></div>
+  <div class="links"><a href="#como">Como funciona</a><a href="#canal">Seu canal</a><a href="#dias">As aulas</a><a href="#recebe">O que você recebe</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a></div>
   <a class="btn buy sm" href="#planos">Quero começar</a>
 </div></nav>
 
 <header class="band dark" id="topo"><div class="wrap">
   <div class="hero">
     <div>
-      <span class="tag eb" id="heroTag">Desafio Três Vitrines · 10 dias</span>
-      <h1>Comece a vender nos 3 maiores marketplaces <span class="r">do Brasil.</span></h1>
+      <span class="tag eb" id="heroTag">FORJA SELLER</span>
+      <h1>Do zero à primeira venda nos 3 maiores marketplaces <span class="r">do Brasil.</span></h1>
       <div class="chs" aria-label="Os três canais"><span class="chn sh">Shopee</span><span class="chn tk">TikTok Shop</span><span class="chn ml">Mercado Livre</span></div>
-      <ul class="ticks"><li>Sem estoque</li><li>Sem CNPJ</li><li>Sem mostrar o rosto</li></ul>
-      <p class="hl"><b>10 dias</b> · 1 tarefa por dia · a IA faz os vídeos</p>
+      <ul class="ticks"><li>Do produto à primeira venda</li><li>Aulas de 5 a 15 min</li><li>Calculadora de preço inclusa</li></ul>
+      <p class="hl"><b>84 aulas</b> · no seu ritmo · sua loja, no seu nome</p>
       <div class="ctas"><a class="btn buy" href="#planos">Quero começar</a><a class="btn ghost" href="#canal">Descobrir meu canal</a></div>
     </div>
-    <div class="vit" aria-label="Um vídeo curto sobre uma garrafa térmica, publicado na Shopee, no TikTok Shop e no Mercado Livre">
+    <div class="vit" aria-label="Uma garrafa térmica anunciada na sua loja da Shopee, do TikTok Shop e do Mercado Livre, com um vídeo curto do produto">
       <svg class="wire" id="wire" aria-hidden="true"></svg>
       <div class="phone" id="phone"><div class="screen">
         <div class="vtop"><span>Seguindo</span><b>Para você</b></div>
@@ -487,17 +514,17 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
         <div class="vbuy"><i class="pimg pi-garrafa" role="img" aria-label="Garrafa térmica"></i><div><b>Garrafa térmica 500 ml</b><span>R$ 49,90</span></div><em>Comprar</em></div>
       </div></div>
       <div class="shops" id="shops">
-        <div class="shop sh"><div class="sh-h">Shopee</div><div class="sh-b"><i class="pimg pi-garrafa" role="img" aria-label="Garrafa térmica"></i><div><b>Garrafa térmica 500 ml</b><span class="pr">R$ 49,90</span><small>● vídeo no ar</small></div></div></div>
-        <div class="shop tk"><div class="sh-h">TikTok Shop</div><div class="sh-b"><i class="pimg pi-garrafa" role="img" aria-label="Garrafa térmica"></i><div><b>Garrafa térmica 500 ml</b><span class="pr">R$ 49,90</span><small>● vídeo no ar</small></div></div></div>
-        <div class="shop ml"><div class="sh-h">Mercado Livre</div><div class="sh-b"><i class="pimg pi-garrafa" role="img" aria-label="Garrafa térmica"></i><div><b>Garrafa térmica 500 ml</b><span class="pr">R$ 49,90</span><small>● vídeo no ar</small></div></div></div>
+        <div class="shop sh"><div class="sh-h">Shopee</div><div class="sh-b"><i class="pimg pi-garrafa" role="img" aria-label="Garrafa térmica"></i><div><b>Garrafa térmica 500 ml</b><span class="pr">R$ 49,90</span><small>● anúncio no ar</small></div></div></div>
+        <div class="shop tk"><div class="sh-h">TikTok Shop</div><div class="sh-b"><i class="pimg pi-garrafa" role="img" aria-label="Garrafa térmica"></i><div><b>Garrafa térmica 500 ml</b><span class="pr">R$ 49,90</span><small>● anúncio no ar</small></div></div></div>
+        <div class="shop ml"><div class="sh-h">Mercado Livre</div><div class="sh-b"><i class="pimg pi-garrafa" role="img" aria-label="Garrafa térmica"></i><div><b>Garrafa térmica 500 ml</b><span class="pr">R$ 49,90</span><small>● anúncio no ar</small></div></div></div>
       </div>
     </div>
   </div>
   <div class="proof">
-    <div class="pf"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg></span><strong><em>1</em> vídeo</strong><span>Você grava uma vez e ele vai para as três vitrines.</span><div class="viz"><b class="d3 sh">Shopee</b><b class="d3 tk">TikTok</b><b class="d3 ml">Mercado Livre</b></div></div>
-    <div class="pf"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m9 15 2 2 4-4"/></svg></span><strong><em>10</em> dias</strong><span>Uma tarefa curta por dia, com começo, meio e fim.</span><div class="viz"><div class="tk10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
-    <div class="pf"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span><strong><em>0</em> estoque</strong><span>Você indica o produto. A loja guarda, embala e entrega.</span><div class="viz"><b class="tg no">comprar estoque</b><b class="tg">sem risco</b></div></div>
-    <div class="pf"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="12" r="2.5"/><path d="M14 10h4M14 14h3"/></svg></span><strong>Só o <em>CPF</em></strong><span>Começa como pessoa física. Empresa só quando valer a pena.</span><div class="viz"><b class="tg no">CNPJ</b><b class="tg">começa hoje</b></div></div>
+    <div class="pf"><strong><em>84</em> aulas</strong><span>De 5 a 15 minutos cada, na ordem certa, no plano completo.</span><div class="viz"><div class="tk10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+    <div class="pf"><strong><em>3</em> lojas</strong><span>Abertas passo a passo, uma em cada canal, no seu nome.</span><div class="viz"><b class="d3 sh">Shopee</b><b class="d3 tk">TikTok</b><b class="d3 ml">Mercado Livre</b></div></div>
+    <div class="pf"><strong><em>3</em> calculadoras</strong><span>Comissão, taxa, frete e imposto na conta antes de vender.</span><div class="viz"><b class="tg no">preço no chute</b><b class="tg">margem certa</b></div></div>
+    <div class="pf"><strong>A <em>1ª</em> venda</strong><span>Envio, atendimento e reputação até ela chegar, e depois dela.</span><div class="viz"><b class="tg no">improviso</b><b class="tg">rotina de 30 dias</b></div></div>
   </div>
 </div></header>
 
@@ -505,29 +532,30 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
   <div class="two">
     <div>
       <p class="eb">Como funciona</p>
-  <h2>Vende primeiro.<br><span class="r">Estoca depois.</span></h2>
-      <p class="lead mut">A maioria das pessoas trava antes de começar: acha que precisa comprar estoque, abrir CNPJ e aparecer nos vídeos. Não precisa. Você começa como afiliado: divulga produtos de outras lojas e ganha comissão em cada venda, paga pelo próprio marketplace.</p>
-      <p class="lead mut">Enquanto isso, os seus números mostram o que vende de verdade. Estoque e CNPJ só entram depois, e só para o produto que já provou que vende.</p>
+  <h2>Produto certo, preço certo,<br><span class="r">loja no ar.</span></h2>
+      <p class="lead mut">Quem começa sozinho costuma errar em três lugares: escolhe o produto no chute, esquece as taxas na hora de dar o preço e abre a loja sem conhecer as regras do canal. O FORJA SELLER segue a ordem certa, uma aula curta de cada vez.</p>
+      <p class="lead mut">Primeiro vem o Início, que serve para os três canais: produto, fornecedor, margem e MEI. Depois, o curso do seu canal, do cadastro da loja até a rotina dos primeiros 30 dias.</p>
     </div>
     <div class="box">
       <h3>Para quem é</h3>
       <ul class="list">
-        <li>Quem quer começar no marketplace e não sabe por onde</li>
-        <li>Quem não tem dinheiro para estoque nem CNPJ agora</li>
-        <li>Quem não quer aparecer em vídeo</li>
-        <li>Quem tem 15 a 30 minutos por dia e quer um passo a passo com data para acabar</li>
+        <li>Quem quer ter o próprio negócio no marketplace e não sabe por onde começar</li>
+        <li>Quem já tem um produto, ou quer ter, e precisa colocar à venda do jeito certo</li>
+        <li>Quem já tentou vender e se perdeu em taxa, frete e regra</li>
+        <li>Quem quer aulas curtas e práticas, no próprio ritmo</li>
       </ul>
       <h3 style="margin-top:26px">Para quem não é</h3>
       <ul class="list no">
-        <li>Quem procura dinheiro rápido sem fazer as tarefas</li>
+        <li>Quem procura dinheiro rápido sem colocar a mão na massa</li>
+        <li>Quem quer revender sem estoque ou fazer dropshipping</li>
         <li>Quem quer promessa de quanto vai ganhar: a gente não faz essa promessa</li>
       </ul>
     </div>
   </div>
   <div class="mech">
-    <div class="box"><div class="n">1</div><h3>A IA escolhe com você</h3><p class="mut">Produtos com boa comissão, muita procura e boas avaliações. Você aprova.</p></div>
-    <div class="box"><div class="n">2</div><h3>Um vídeo, três versões</h3><p class="mut">Roteiro e vídeo sem rosto feitos com IA, ajustados para cada canal.</p></div>
-    <div class="box"><div class="n">3</div><h3>Os números dizem o próximo passo</h3><p class="mut">Você lê o que vende e o que não vende, e repete o que funciona.</p></div>
+    <div class="box"><div class="n">1</div><h3>Escolhe o produto e o fornecedor</h3><p class="mut">Valida a procura e a concorrência antes de comprar e negocia sem cair em golpe.</p></div>
+    <div class="box"><div class="n">2</div><h3>Calcula o preço em cada canal</h3><p class="mut">Com as calculadoras da Forja: comissão, taxa, frete, imposto e o preço mínimo.</p></div>
+    <div class="box"><div class="n">3</div><h3>Abre a loja e faz a primeira venda</h3><p class="mut">Cadastro, anúncio, envio e atendimento, com aula prática do início ao fim.</p></div>
   </div>
 </div></section>
 
@@ -539,7 +567,7 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
     <div id="quiz">
       <div class="q" data-q="exp"><p>Você já vendeu alguma coisa pela internet?</p><div class="opts"><button type="button" data-v="nunca">Nunca</button><button type="button" data-v="tentei">Já tentei</button><button type="button" data-v="vendo">Já vendo</button></div></div>
       <div class="q" data-q="seg"><p>Você tem perfil com seguidores?</p><div class="opts"><button type="button" data-v="zero">Começo do zero</button><button type="button" data-v="insta">Tenho no Instagram</button><button type="button" data-v="tiktok">Tenho no TikTok</button></div></div>
-      <div class="q" data-q="obj"><p>O que você quer primeiro?</p><div class="opts"><button type="button" data-v="rapido">A primeira comissão logo</button><button type="button" data-v="alcance">Alcance para crescer</button><button type="button" data-v="todos">Estar nos três</button></div></div>
+      <div class="q" data-q="obj"><p>O que você quer primeiro?</p><div class="opts"><button type="button" data-v="rapido">A primeira venda logo</button><button type="button" data-v="alcance">Vender com vídeo</button><button type="button" data-v="todos">Estar nos três</button></div></div>
     </div>
     <div class="qres" aria-live="polite">
       <span class="k" id="qK">Responda as perguntas ao lado</span>
@@ -552,23 +580,25 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
 </div></section>
 
 <section class="band" id="dias"><div class="wrap">
-  <p class="eb">O desafio</p>
-  <h2>Os 10 dias,<br><span class="r">um de cada vez.</span></h2>
-  <p class="lead mut">Os quatro primeiros dias montam a base, que serve para os três canais. Depois, cada canal ganha os seus dias. No plano de um canal só, são 7 dias: a base, os 2 dias do canal e a live.</p>
-  <ol class="days" id="dayList"></ol>
+  <p class="eb">As aulas</p>
+  <h2>Tudo o que você<br><span class="r">vai aprender.</span></h2>
+  <p class="lead mut">Aulas de 5 a 15 minutos, na ordem certa. Todo plano começa pelo Início. Depois vem o curso do canal que você escolher, ou dos três.</p>
+  <div class="gtabs" role="tablist" id="gTabs"></div>
+  <div class="gmods" id="gMods"></div>
+  <p class="note" style="margin-top:18px">Grade em revisão: nomes e tempos podem mudar um pouco até a gravação. As regras e taxas de cada canal são conferidas antes de gravar.</p>
 </div></section>
 
 <section class="band dark" id="recebe"><div class="wrap">
   <p class="eb">Os entregáveis</p>
   <h2>Por dentro do que<br><span class="r">você recebe.</span></h2>
-  <p class="lead mut">Não é só aula. São ferramentas que você usa todo dia, no celular ou no computador, feitas para quem está começando do zero.</p>
+  <p class="lead mut">Não é só aula. São ferramentas e práticas que você usa no celular ou no computador, feitas para quem está começando do zero.</p>
   <div class="mk">
 
     <article class="tile wide">
       <div>
-        <span class="pill">Incluso no combo · +R$27 no plano de um canal</span>
-        <h3>Calculadora dos Seus Números</h3>
-        <p>Você coloca o preço e a comissão e vê na hora quanto sobra no seu bolso, depois de imposto e gastos. Quando tiver o seu produto, ela mostra a taxa de cada canal, o lucro por venda e o preço mínimo para não ter prejuízo.</p>
+        <span class="pill g">Em todos os planos</span>
+        <h3>Calculadoras de precificação</h3>
+        <p>Uma para cada canal. Você coloca o custo do produto e vê na hora a taxa, o frete, o imposto, o lucro por venda e o preço mínimo para não ter prejuízo.</p>
       </div>
       <div class="st"><div class="glow"></div>
         <div class="lap" role="img" aria-label="Notebook mostrando a calculadora: sobram R$ 25,45 por venda na Shopee">
@@ -599,82 +629,83 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
 
     <article class="tile">
       <div class="st"><div class="glow"></div>
-        <div class="ph" role="img" aria-label="Celular mostrando a Lista Quente de Fornecedores da Shopee"><div class="s">
-          <div class="hd"><b>Lista Quente · Shopee</b><small>Dezembro · 50 fornecedores</small></div>
-          <div class="lq">
-            <div><i class="pimg pi-garrafa" role="img" aria-label="Garrafa térmica"></i><span><b>Garrafa térmica 500 ml</b><small>★ 4,9 · 8 mil vendas</small><em>Comissão 12%</em></span></div>
-            <div><i class="pimg pi-organizador" role="img" aria-label="Organizador de gaveta"></i><span><b>Organizador de gaveta</b><small>★ 4,8 · 5 mil vendas</small><em>Comissão 10%</em></span></div>
-            <div><i class="pimg pi-liquidificador" role="img" aria-label="Mini liquidificador"></i><span><b>Mini liquidificador portátil</b><small>★ 4,7 · 12 mil vendas</small><em>Comissão 9%</em></span></div>
-            <div><i class="pimg pi-luminaria" role="img" aria-label="Luminária de mesa"></i><span><b>Luminária LED de mesa</b><small>★ 4,9 · 3 mil vendas</small><em>Comissão 11%</em></span></div>
-            <div><i class="pimg pi-potes" role="img" aria-label="Potes com tampa"></i><span><b>Kit potes com tampa de bambu</b><small>★ 4,8 · 9 mil vendas</small><em>Comissão 8%</em></span></div>
+        <div class="ph" role="img" aria-label="Celular mostrando a área de membros do FORJA SELLER, com os módulos do Início e o progresso de cada um"><div class="s">
+          <div class="hd"><b>FORJA SELLER · Início</b><small>26 aulas · 4h25</small></div>
+          <div class="lq am">
+            <div><i class="mn">IN0</i><span><b>Boas-vindas</b><small>3 aulas</small><em>Concluído</em></span></div>
+            <div><i class="mn">IN1</i><span><b>O Mapa do Seller</b><small>5 aulas</small><em>Concluído</em></span></div>
+            <div><i class="mn on">IN2</i><span><b>Produto Certo</b><small>5 aulas · 2 de 5</small><em class="now">Continuar</em></span></div>
+            <div><i class="mn">IN3</i><span><b>Fornecedor e Margem</b><small>7 aulas</small></span></div>
+            <div><i class="mn">IN4</i><span><b>Casa em Ordem</b><small>6 aulas</small></span></div>
           </div>
         </div></div>
       </div>
-      <div><span class="pill">Incluso no combo · +R$37 no plano de um canal</span><h3>Lista Quente de Fornecedores</h3><p>Todo mês, durante 3 meses: lojas selecionadas com os produtos que mais vendem, a comissão e a avaliação de cada um.</p></div>
+      <div><span class="pill g">Em todos os planos</span><h3>Área de membros, na ordem certa</h3><p>Módulos curtos, do Início ao seu canal. Você vê o que já fez e continua de onde parou, no celular ou no computador.</p></div>
     </article>
 
     <article class="tile">
       <div class="st"><div class="glow"></div>
-        <div class="ph" role="img" aria-label="Celular mostrando a conversa com o assistente de IA que escolhe produto e escreve roteiro"><div class="s">
-          <div class="hd"><b>Assistente Forja</b><small>escolhe produto e escreve roteiro</small></div>
+        <div class="ph" role="img" aria-label="Celular mostrando a FORJA IA transformando a foto de uma garrafa térmica em foto de anúncio"><div class="s">
+          <div class="hd"><b>FORJA IA</b><small>foto, vídeo e infográfico do produto</small></div>
           <div class="chat">
-            <div class="bub me">Esse produto é bom para começar? Garrafa térmica 500 ml</div>
-            <div class="bub ai"><b>É, sim.</b> Comissão de 12%, nota 4,9 e muita procura nesta época. Aqui vai um roteiro de 15 segundos, sem rosto:<div class="rot">“Seu café ainda quente às 4 da tarde? Olha essa garrafa...”</div></div>
-            <div class="bub me">Faz mais 2 versões</div>
+            <div class="bub me">Foto principal da garrafa 500 ml: fundo branco, luz suave, dentro da regra da Shopee</div>
+            <div class="bub ai"><b>Pronta.</b> Recorte a partir da sua foto real, sem inventar detalhe do produto.<i class="pimg pi-garrafa iaimg" role="img" aria-label="Foto da garrafa térmica"></i></div>
+            <div class="bub me">Agora uma foto de uso, na mesa do café</div>
           </div>
         </div></div>
       </div>
-      <div><span class="pill g">Em todos os planos</span><h3>Assistentes de IA prontos</h3><p>Você manda o produto e recebe a análise, os roteiros e a legenda. Também leem os seus números e dizem o que repetir.</p></div>
+      <div><span class="pill">Adicional no pagamento · +R$ 37</span><h3>FORJA IA</h3><p>15 aulas para fazer foto principal, foto de uso, infográfico e vídeo curto do produto com IA, dentro das regras de cada canal. Vem com biblioteca de prompts.</p></div>
     </article>
 
     <article class="tile">
       <div class="st"><div class="glow"></div>
-        <div class="cal" role="img" aria-label="Calendário de 30 dias de posts do Plano 1.000 Seguidores, com os 9 primeiros dias feitos">
-          <div class="ch"><b>Plano 1.000 Seguidores</b><small>dia 10 de 30</small></div>
+        <div class="cal" role="img" aria-label="Calendário da rotina dos primeiros 30 dias da loja, com os 9 primeiros dias feitos">
+          <div class="ch"><b>Rotina dos 30 dias</b><small>dia 10 de 30</small></div>
           <div class="gr" id="calGrid"></div>
-          <div class="nx"><b>Post de hoje</b>Antes e depois: mostre o problema que o produto resolve em 3 cenas.</div>
+          <div class="nx"><b>Tarefa de hoje</b>Responder as perguntas em até 1 hora e postar os pedidos antes da coleta.</div>
         </div>
       </div>
-      <div><span class="pill">TikTok Shop e combo</span><h3>Plano 1.000 Seguidores</h3><p>30 dias de posts prontos, com a ideia e o roteiro de cada dia, para você chegar ao mínimo que o TikTok pede para liberar a comissão.</p></div>
+      <div><span class="pill g">Em todos os planos</span><h3>Rotina dos primeiros 30 dias</h3><p>O que fazer em cada dia depois que a loja abre: perguntas, envios, avaliações e o que olhar nos números para não perder a nota da loja.</p></div>
     </article>
 
     <article class="tile">
       <div class="st"><div class="glow"></div>
-        <div class="fan" role="img" aria-label="Cartões com começos de vídeo prontos">
-          <div class="c"><span>#12</span>“Comprei achando que era bobagem e...”<small>curiosidade</small></div>
-          <div class="c"><span>#31</span>“3 coisas que ninguém te conta sobre...”<small>lista</small></div>
-          <div class="c"><span>#07</span>“Se você ainda faz isso na mão, para tudo.”<small>problema e solução</small></div>
+        <div class="fan" role="img" aria-label="Cartões das aulas práticas do curso">
+          <div class="c"><span>IN3.6</span>Precificando o mesmo produto nos três canais<small>prática</small></div>
+          <div class="c"><span>ML3.4</span>Cadastrando o primeiro anúncio do início ao fim<small>prática</small></div>
+          <div class="c"><span>SH3.4</span>“Cadastrando o primeiro produto do início ao fim.”<small>prática · tela a tela</small></div>
         </div>
       </div>
-      <div><span class="pill g">Em todos os planos</span><h3>60 começos de vídeo</h3><p>Frases prontas para os primeiros 3 segundos, que fazem a pessoa parar de rolar. É só trocar o produto.</p></div>
+      <div><span class="pill g">Em todos os planos</span><h3>Aulas práticas, tela a tela</h3><p>Nas partes que mais travam, a gente faz junto com você: validar o produto, dar o preço e cadastrar o primeiro anúncio.</p></div>
     </article>
 
   </div>
-  <p class="mknote">Telas ilustrativas, com produtos e números de exemplo. As listas e as comissões mudam todo mês e em cada canal.</p>
+  <p class="mknote">Telas ilustrativas, com produtos e números de exemplo. As taxas e regras mudam em cada canal e são conferidas antes de gravar.</p>
 </div></section>
 
 <section class="band alt" id="planos"><div class="wrap">
   <p class="eb">Planos</p>
   <h2>Escolha<br><span class="r">como começar.</span></h2>
-  <p class="lead mut" id="planLead">Um canal ou os três. No plano dos três, a lista de fornecedores e a calculadora de todos os canais já vêm dentro.</p>
+  <p class="lead mut" id="planLead">Um canal ou os três. Todo plano começa pelo Início, a base de quem vende: produto, fornecedor, preço e MEI.</p>
   <div class="plans">
     <article class="combo">
       <span class="flag">Mais completo</span>
-      <h3 style="font-size:clamp(26px,3vw,34px)">Desafio 10 Dias: Três Vitrines</h3>
+      <h3 style="font-size:clamp(26px,3vw,34px)">FORJA SELLER · Três Canais</h3>
       <div class="chs" aria-label="Os três canais"><span class="chn sh">Shopee</span><span class="chn tk">TikTok Shop</span><span class="chn ml">Mercado Livre</span></div>
-      <p style="color:#CFC8BE;margin-top:8px">Grave uma vez e apareça nas três maiores vitrines do Brasil. O que levaria 21 dias, um canal de cada vez, você faz em <b style="color:var(--fag)">10</b>.</p>
+      <p style="color:#CFC8BE;margin-top:8px">Faça o Início uma vez e abra a sua loja nos três maiores marketplaces do Brasil. <b style="color:var(--fag)">84 aulas</b>, cerca de 14 horas, no seu ritmo.</p>
       <div class="price"><span class="now" id="pCombo"></span><s id="pComboOld"></s><span class="par" id="pComboPar"></span></div>
       <table class="anc"><tbody>
-        <tr><td>Os 3 desafios de 7 dias</td><td>R$ 291,00</td></tr>
-        <tr><td>Lista Quente de Fornecedores dos 3 canais, por 3 meses</td><td>R$ 111,00</td></tr>
-        <tr><td>Calculadora dos Seus Números dos 3 canais</td><td>R$ 81,00</td></tr>
-        <tr class="t"><td>Tudo isso separado</td><td><s>R$ 483,00</s></td></tr>
+        <tr><td>FORJA SELLER · Shopee (Início + Shopee)</td><td>R$ 97,00</td></tr>
+        <tr><td>FORJA SELLER · TikTok Shop (Início + TikTok Shop)</td><td>R$ 97,00</td></tr>
+        <tr><td>FORJA SELLER · Mercado Livre (Início + Mercado Livre)</td><td>R$ 97,00</td></tr>
+        <tr class="t"><td>Os três separados</td><td><s>R$ 291,00</s></td></tr>
       </tbody></table>
       <ul class="inc">
-        <li>Dia 0: o mapa do marketplace para quem nunca vendeu</li>
-        <li>Assistentes de IA para escolher produto, escrever roteiro e ler os números</li>
-        <li>60 começos de vídeo prontos para copiar</li>
-        <li>Plano 1.000 Seguidores para liberar a comissão do TikTok</li>
+        <li>Início: produto, fornecedor, margem e MEI (26 aulas)</li>
+        <li>Os cursos completos de Shopee, TikTok Shop e Mercado Livre (58 aulas)</li>
+        <li>3 calculadoras de precificação, uma para cada canal</li>
+        <li>Aulas práticas: o primeiro anúncio cadastrado do início ao fim</li>
+        <li>Rotina dos primeiros 30 dias em cada canal</li>
         <li>Acesso à comunidade do WhatsApp, com dicas exclusivas</li>
         <li>Live de encerramento ao vivo, para tirar dúvidas e ver os próximos passos</li>
       </ul>
@@ -682,36 +713,36 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
     </article>
     <div class="solo" id="solo"></div>
   </div>
-  <p class="note">Pagamento único, acesso imediato depois da confirmação. Garantia de 7 dias. Shopee, TikTok Shop e Mercado Livre são marcas dos seus donos. A Forja não tem vínculo com elas: ensina a usar os programas oficiais de cada uma.</p>
+  <p class="note">Pagamento único, acesso imediato depois da confirmação. Garantia de 7 dias. Na finalização da compra, você pode somar a FORJA IA por R$ 37. Shopee, TikTok Shop e Mercado Livre são marcas dos seus donos. A Forja não tem vínculo com elas: ensina a vender nelas.</p>
 </div></section>
 
 <section class="band" id="junto"><div class="wrap">
   <p class="eb">Calculadora</p>
   <h2>Faça a conta<br><span class="r">antes de começar.</span></h2>
-  <p class="lead mut">Uma amostra da Calculadora dos Seus Números. Coloque o preço de um produto, a comissão e quantas vendas você imagina por mês.</p>
+  <p class="lead mut">Uma amostra da calculadora da Shopee, que vem no Início. Coloque o preço de venda, quanto o produto te custa e a embalagem.</p>
   <div class="calc">
     <div>
-      <div class="fl"><label for="cP">Preço do produto</label><div class="in"><span>R$</span><input id="cP" inputmode="decimal" value="79,90"></div></div>
-      <div class="fl"><label for="cC">Comissão</label><div class="in"><input id="cC" inputmode="decimal" value="8" style="padding-left:12px"><span>%</span></div></div>
-      <div class="fl"><label for="cV">Vendas por mês pelo seu link</label><div class="in"><input id="cV" inputmode="numeric" value="30" style="padding-left:12px"><span>vendas</span></div></div>
+      <div class="fl"><label for="cP">Preço de venda na Shopee</label><div class="in"><span>R$</span><input id="cP" inputmode="decimal" value="79,90"></div></div>
+      <div class="fl"><label for="cC">Quanto o produto te custa</label><div class="in"><span>R$</span><input id="cC" inputmode="decimal" value="28,00"></div></div>
+      <div class="fl"><label for="cV">Embalagem por pedido</label><div class="in"><span>R$</span><input id="cV" inputmode="decimal" value="2,50"></div></div>
     </div>
     <div aria-live="polite">
-      <p style="font-weight:600;color:#CFC8BE;margin:0">Comissões no mês</p>
+      <p style="font-weight:600;color:#CFC8BE;margin:0">Sobra por venda, antes do imposto</p>
       <div class="big" id="cOut">R$ 0</div>
       <p id="cSay" style="color:#CFC8BE;margin-top:10px"></p>
-      <p style="font-size:14px;color:#A49D93">Exemplo com números que você escolhe, não é previsão de ganho. A comissão de cada produto aparece no painel do canal.</p>
+      <p style="font-size:14px;color:#A49D93">Exemplo com a tabela de taxas da Shopee de dez/2026, que muda: confira no painel oficial. A calculadora completa também desconta imposto, frete e anúncio.</p>
     </div>
   </div>
 </div></section>
 
 <section class="band dark" id="caminho"><div class="wrap">
-  <p class="eb">Depois do desafio</p>
-  <h2>O desafio é o<br><span class="r">primeiro degrau.</span></h2>
-  <p class="lead mut">Quem quiser continuar tem o caminho inteiro, do primeiro vídeo até a sua marca vendendo com a gente operando. Cada degrau entrega uma coisa concreta.</p>
+  <p class="eb">O caminho</p>
+  <h2>Da primeira venda<br><span class="r">até a escala.</span></h2>
+  <p class="lead mut">Quem quiser continuar tem o caminho inteiro, da primeira venda até a sua marca vendendo com a gente operando. Cada degrau entrega uma coisa concreta.</p>
   <div class="steps">
-    <div class="step"><span class="num">1</span><b>Desafio Três Vitrines</b><span>Você aprende a vender sem estoque e sem CNPJ, com vídeos no ar.</span></div>
-    <div class="step"><span class="num">2</span><b>Clube Primeiras Vendas</b><span>Descobre, com os seus números, o produto que vende e faz o primeiro lote pequeno.</span></div>
-    <div class="step"><span class="num">3</span><b>Formalização</b><span>Abre o MEI, monta a loja no seu CNPJ e começa a vender o seu produto.</span></div>
+    <div class="step"><span class="num">1</span><b>Início</b><span>Produto certo, fornecedor, preço com taxa e o MEI aberto.</span></div>
+    <div class="step"><span class="num">2</span><b>Seu canal</b><span>Loja aberta, anúncio no ar e a rotina das primeiras vendas.</span></div>
+    <div class="step"><span class="num">3</span><b>FORJA SCALE</b><span>Ads, creators e afiliados, datas que vendem e uma operação que aguenta.</span></div>
     <div class="step"><span class="num">4</span><b>Forja</b><span>Você faz o produto. A Forja faz ele vender no marketplace.</span></div>
   </div>
   <div class="base" aria-hidden="true"></div>
@@ -720,11 +751,11 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
 <section class="band" id="verdade"><div class="wrap">
   <p class="eb">Sem promessa</p>
   <h2>A verdade sobre<br><span class="r">cada canal.</span></h2>
-  <p class="lead mut">A gente prefere que você saiba antes de comprar. Cada programa de afiliado tem as suas regras, e elas mudam: no desafio, você confere tudo no portal oficial junto com a gente.</p>
+  <p class="lead mut">A gente prefere que você saiba antes de comprar. Cada marketplace tem as suas regras e taxas, e elas mudam: nas aulas, você confere tudo no painel oficial junto com a gente.</p>
   <div class="truth">
-    <div class="box"><h3>Shopee <span class="sp">mais rápido</span></h3><p class="mut">Aceita CPF e não pede número mínimo de seguidores. Pede um perfil público em rede social, que você monta no dia 1. É por onde a maioria começa.</p></div>
-    <div class="box"><h3>TikTok Shop <span class="sp mid">pede seguidores</span></h3><p class="mut">Para ganhar comissão como afiliado, o TikTok costuma pedir um número mínimo de seguidores (hoje, em geral, 1.000). Ninguém garante isso em 7 dias. Por isso o desafio vem com o Plano 1.000 Seguidores, para você chegar lá postando com método.</p></div>
-    <div class="box"><h3>Mercado Livre <span class="sp low">mais lento</span></h3><p class="mut">Aceita CPF, passa por análise e paga a comissão em até cerca de 60 dias. Quem é vendedor no Mercado Livre não pode ser afiliado lá. É o canal que mais cresce no médio prazo.</p></div>
+    <div class="box"><h3>Shopee <span class="sp">mais simples</span></h3><p class="mut">Cadastro simples e público que busca preço. É por onde a maioria começa. Em produto barato, a taxa fixa por item pesa: por isso a conta vem antes do anúncio.</p></div>
+    <div class="box"><h3>TikTok Shop <span class="sp mid">pede vídeo</span></h3><p class="mut">Aqui o vídeo é a vitrine: a venda nasce do conteúdo e da live. A loja passa por aprovação de categoria e documentos, e pede constância para crescer.</p></div>
+    <div class="box"><h3>Mercado Livre <span class="sp low">pede reputação</span></h3><p class="mut">O maior marketplace do Brasil, com muita gente buscando produto todo dia. Atraso e reclamação derrubam a reputação, e a reputação manda em quem aparece.</p></div>
   </div>
 </div></section>
 
@@ -735,7 +766,7 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
       <p class="eb">Garantia</p>
   <h2>Duas garantias,<br><span class="r">sem letra miúda.</span></h2>
       <p class="lead"><b>Garantia incondicional de 7 dias.</b> Não gostou, pede o dinheiro de volta dentro de 7 dias, sem precisar explicar.</p>
-      <p class="lead"><b>Garantia de processo.</b> Fez todas as tarefas e não ficou com os seus vídeos no ar? A gente devolve o valor. A gente não promete quanto você vai ganhar. Promete o caminho e a sua vitrine montada.</p>
+      <p class="lead"><b>Garantia de processo.</b> Fez as aulas práticas e não conseguiu deixar o seu primeiro anúncio no ar? A gente devolve o valor. A gente não promete quanto você vai ganhar. Promete o caminho e a sua loja aberta do jeito certo.</p>
     </div>
   </div>
 </div></section>
@@ -748,8 +779,8 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
 
 <section class="band dark final"><div class="wrap">
   <p class="eb">Turma Fundadora</p>
-  <h2>Sua primeira vitrine<br><span class="r">pode estar no ar em poucos dias.</span></h2>
-  <p class="lead">Sem estoque, sem CNPJ, sem mostrar o rosto. Uma tarefa por dia, e a gente junto.</p>
+  <h2>Sua loja no ar,<br><span class="r">do jeito certo.</span></h2>
+  <p class="lead">Do produto à primeira venda, com aulas curtas e a gente junto na comunidade.</p>
   <div class="ctas"><a class="btn buy" data-buy="combo" href="#planos">Quero os três canais</a><a class="btn ghost" href="#canal">Descobrir meu canal</a></div>
 </div></section>
 
@@ -760,7 +791,7 @@ section.band:not(.dark)+section.band:not(.dark){border-top:1px solid #15141314}
   <p style="margin:0">Resultados dependem de cada pessoa, do produto e do mercado. Nenhum conteúdo desta página é promessa de ganho.</p>
 </div></footer>
 
-<div class="bar" id="bar" aria-hidden="true"><div><small>Três canais, tudo incluso</small><b id="barP"></b></div><a class="btn buy sm" data-buy="combo" href="#planos">Quero começar</a></div>
+<div class="bar" id="bar" aria-hidden="true"><div><small>Início + os 3 canais</small><b id="barP"></b></div><a class="btn buy sm" data-buy="combo" href="#planos">Quero começar</a></div>
 
 <script>
 {
@@ -783,62 +814,86 @@ $('barP').textContent = brl(P.tres);
 if (CONFIG.fundadora) $('heroTag').textContent = `Turma Fundadora · vendas até ${CONFIG.fundadoraAte}`;
 
 const SOLO = [
-  {k: 'shopee', c: 'Shopee', pe: 'pela Shopee', n: 'Desafio 7 Dias Shopee', t: 'O caminho mais rápido', d: 'Aceita CPF e não pede seguidores. É por onde a maioria começa. A lista e a calculadora você pode somar no pagamento.'},
-  {k: 'tiktok', c: 'TikTok Shop', pe: 'pelo TikTok Shop', n: 'Desafio 7 Dias TikTok Shop', t: 'Para crescer com vídeo', d: 'Vem com o Plano 1.000 Seguidores para liberar a comissão. A lista e a calculadora você pode somar no pagamento.'},
-  {k: 'ml', c: 'Mercado Livre', pe: 'pelo Mercado Livre', n: 'Desafio 7 Dias Mercado Livre', t: 'Para pensar no médio prazo', d: 'O maior marketplace do Brasil, com comissão paga em até cerca de 60 dias. A lista e a calculadora você pode somar no pagamento.'}
+  {k: 'shopee', c: 'Shopee', pe: 'pela Shopee', t: 'O começo mais simples', d: 'O Início + o curso da Shopee: 43 aulas, cerca de 7h20. Cadastro simples, e é por onde a maioria começa.'},
+  {k: 'tiktok', c: 'TikTok Shop', pe: 'pelo TikTok Shop', t: 'Para vender com vídeo', d: 'O Início + o curso do TikTok Shop: 48 aulas, cerca de 8 horas. Inclui vídeo de produto com o celular e a primeira live.'},
+  {k: 'ml', c: 'Mercado Livre', pe: 'pelo Mercado Livre', t: 'O maior marketplace do Brasil', d: 'O Início + o curso do Mercado Livre: 45 aulas, cerca de 7h40. Busca, reputação, catálogo e Mercado Envios.'}
 ];
 const MARK = {shopee: ['S', 'c-sh'], tiktok: ['T', 'c-tk'], ml: ['M', 'c-ml']};
-$('solo').innerHTML = SOLO.map(s => `<article class="card ${MARK[s.k][1]}" id="plano-${s.k}"><div class="ct"><span class="cn"><i aria-hidden="true">${MARK[s.k][0]}</i><span>${s.k === 'tiktok' ? s.c.replace(/o/g, '<span class="gl">o</span>') : s.c}</span></span><span class="cd">Desafio 7 dias</span></div><div class="cb"><span class="who">${s.t}</span><div class="pr"><span class="now">${brl(P.um)}</span>${CONFIG.fundadora ? `<s>de ${brl(PRECO.cheio.um)}</s>` : ''}</div><p>${s.d}</p><div class="add"><span>+ Lista Quente R$ 37</span><span>+ Calculadora R$ 27</span></div><a class="go" data-buy="${s.k}" href="#planos">Começar ${s.pe}</a></div></article>`).join('');
+$('solo').innerHTML = SOLO.map(s => `<article class="card ${MARK[s.k][1]}" id="plano-${s.k}"><div class="ct"><span class="cn"><i aria-hidden="true">${MARK[s.k][0]}</i><span>${s.k === 'tiktok' ? s.c.replace(/o/g, '<span class="gl">o</span>') : s.c}</span></span><span class="cd">Início + canal</span></div><div class="cb"><span class="who">${s.t}</span><div class="pr"><span class="now">${brl(P.um)}</span>${CONFIG.fundadora ? `<s>de ${brl(PRECO.cheio.um)}</s>` : ''}</div><p>${s.d}</p><div class="add"><span>Calculadora inclusa</span><span>+ FORJA IA R$ 37 no pagamento</span></div><a class="go" data-buy="${s.k}" href="#planos">Começar ${s.pe}</a></div></article>`).join('');
 
 for (const a of document.querySelectorAll('[data-buy]')) { const url = CONFIG.checkout[a.dataset.buy]; if (url) a.href = url; }
 if (CONFIG.whatsapp) $('zap').href = CONFIG.whatsapp; else $('zap').removeAttribute('href');
 
 $('calGrid').innerHTML = ['S','T','Q','Q','S','S','D'].map(d => `<span class="wk">${d}</span>`).join('') + Array.from({length: 28}, (_, i) => `<span class="${i < 9 ? 'ok' : i === 9 ? 'hj' : ''}">${i < 9 ? '✓' : i + 1}</span>`).join('');
 
-const DAYS = [
-  ['0', 'Base', 'O mapa do marketplace', 'Para quem nunca vendeu: o que é afiliado, como o dinheiro chega, o que vem depois. Quem já sabe pula.'],
-  ['1', 'Base', 'Perfil vitrine e cadastros', 'Perfil público sem rosto e cadastro nos programas de afiliado.'],
-  ['2', 'Base', 'Escolher os produtos', 'Com a IA e a lista de fornecedores. Sai com 5 produtos.'],
-  ['3', 'Base', 'Escrever os roteiros', 'Com a IA e os 60 começos de vídeo. Sai com 7 roteiros.'],
-  ['4', 'Base', 'Montar os vídeos', 'Sem rosto, sem saber editar. Um vídeo, três versões.'],
-  ['5', 'Shopee', 'Vídeos no ar na Shopee', 'Link de afiliado e publicação na Shopee Vídeo.'],
-  ['6', 'Shopee', 'Primeiros números', 'Publicação no perfil vitrine e primeira leitura na calculadora.'],
-  ['7', 'TikTok Shop', 'Perfil que cresce', 'Plano 1.000 Seguidores: rotina de postagem que você consegue manter.'],
-  ['8', 'TikTok Shop', 'Vídeos que prendem', 'Começos que seguram a atenção e o calendário até liberar a comissão.'],
-  ['9', 'Mercado Livre', 'Afiliado no Mercado Livre', 'Cadastro, links e onde divulgar.'],
-  ['10', 'Live', 'Revisão ao vivo', 'Os números dos três canais, o que repetir, o que cortar e o plano dos próximos 30 dias.']
+const GRADE = [
+  {k: 'in', n: 'Início', x: '', h: '26 aulas · 4h25 · em todos os planos', m: [
+    ['IN0', 'Boas-vindas', [['Boas-vindas: como o curso funciona e como usar os materiais', 5], ['Escolha sua trilha: começando do zero ou já tenho produto', 5], ['Expectativa real: tempo, dinheiro e o que acontece nos primeiros 90 dias', 8]]],
+    ['IN1', 'O Mapa do Seller', [['O que é marketplace e de onde vem o lucro de quem vende', 8], ['Mercado Livre, Shopee e TikTok Shop: diferenças, público e qual escolher primeiro', 12], ['Modelos de operação: estoque próprio, fornecedor que envia, produção própria', 10], ['Quanto dinheiro precisa para começar: estoque, embalagem, ferramentas', 10], ['Rotina de quem vende: quanto tempo por dia e como encaixar com outro trabalho', 6]]],
+    ['IN2', 'Produto Certo', [['O que faz um bom produto para marketplace: margem, tamanho, peso, recompra', 10], ['Onde achar ideias: mais vendidos, tendências, buscas e o que está ao seu redor', 12], ['Validando demanda e concorrência antes de comprar', 15], ['Produtos e categorias para evitar: restritos, regulamentados, frágeis, réplicas', 10], ['Prática: validando um produto do zero', 15, 1]]],
+    ['IN3', 'Fornecedor e Margem', [['Tipos de fornecedor: fábrica, atacado, distribuidor, importação', 10], ['Onde achar fornecedor no Brasil: polos atacadistas, atacados online, feiras', 12], ['Como avaliar e negociar: amostra, prazo, mínimo de compra e como fugir de golpe', 12], ['Os custos que ninguém conta: comissão, taxa fixa, frete, imposto, embalagem, devolução', 12], ['As calculadoras de precificação da Forja: Mercado Livre, Shopee e TikTok Shop', 10], ['Prática: precificando o mesmo produto nas três plataformas', 15, 1], ['Primeira compra: quanto comprar e como não travar o dinheiro no estoque', 8]]],
+    ['IN4', 'Casa em Ordem', [['CPF ou CNPJ? O que é o MEI, limites e quando sair dele', 10], ['Abrindo o MEI passo a passo', 12], ['Nota fiscal: quando precisa e como emitir', 12], ['Conta PJ e separar o dinheiro da loja do seu', 6], ['Embalagem e envio: materiais, montagem e custo por pacote', 10], ['Estoque organizado e controle simples de entradas e saídas', 8]]]
+  ]},
+  {k: 'sh', n: 'Shopee', x: 'x-sh', h: '17 aulas · 2h55', m: [
+    ['SH1', 'Conhecendo a Shopee', [['Como a Shopee funciona: busca, recomendação e público', 10], ['Comissão, taxa por item e programas de frete grátis e cashback', 12], ['Regras e o sistema de pontos de penalidade', 10]]],
+    ['SH2', 'Loja aberta', [['Criando a conta no Seller Centre passo a passo', 10], ['Configurando a loja: perfil, decoração e dados fiscais', 10], ['Erros que travam a conta no começo', 8]]],
+    ['SH3', 'Anúncio que aparece', [['Palavras-chave e título para a busca da Shopee', 12], ['Fotos e vídeo do produto dentro das regras', 8], ['Atributos, variações e descrição', 10], ['Prática: cadastrando o primeiro produto do início ao fim', '15-20', 1], ['Preço, cupons da loja e promoções', 10]]],
+    ['SH4', 'Logística', [['Modalidades de envio, coleta e prazos', 10], ['Etiqueta, embalagem e postagem sem atraso', 8]]],
+    ['SH5', 'Primeiras vendas', [['Chat: velocidade de resposta e pós-venda', 8], ['Avaliações e indicadores da loja', 10], ['Devoluções e reclamações', 10], ['Rotina dos primeiros 30 dias', 10]]]
+  ]},
+  {k: 'tt', n: 'TikTok Shop', x: 'x-tk', h: '22 aulas · 3h40', m: [
+    ['TT1', 'Conhecendo o TikTok Shop', [['Como o TikTok Shop funciona: vitrine, vídeo, live e afiliados', 10], ['Taxas, comissões e repasse', 8], ['Regras da plataforma e o que derruba a loja', 10]]],
+    ['TT2', 'Loja aberta', [['Criando a conta no Seller Center passo a passo', 12], ['Vinculando o perfil do TikTok e configurando a loja', 10], ['Aprovação de categorias e documentos', 8]]],
+    ['TT3', 'Produto que aparece', [['Título, palavras-chave e categoria certa', 10], ['Fotos e vídeo do produto dentro das regras', 8], ['Atributos, variações e descrição', 10], ['Prática: cadastrando o primeiro produto do início ao fim', '15-20', 1], ['Preço, frete e promoções da loja', 10]]],
+    ['TT4', 'Conteúdo que vende', [['Por que no TikTok Shop o vídeo é a vitrine', 6], ['Gravando com o celular: vídeo de produto de 15 a 30 s', 12], ['Ganchos e roteiros simples que funcionam', 10], ['Marcando o produto no vídeo e frequência de postagem', 8], ['Primeira live: preparação e roteiro', 12]]],
+    ['TT5', 'Logística', [['Modalidades de envio, coleta e prazos', 10], ['Etiqueta, embalagem e postagem sem atraso', 8]]],
+    ['TT6', 'Primeiras vendas', [['Atendimento no chat e pós-venda', 8], ['Nota da loja e como não perder', 10], ['Devoluções e reclamações', 10], ['Rotina dos primeiros 30 dias', 10]]]
+  ]},
+  {k: 'ml', n: 'Mercado Livre', x: 'x-ml', h: '19 aulas · 3h15', m: [
+    ['ML1', 'Conhecendo o Mercado Livre', [['Como o Mercado Livre funciona: busca, relevância e reputação', 10], ['Anúncio Clássico x Premium, taxas e custos de envio', 12], ['Regras da plataforma e o que suspende a conta', 10]]],
+    ['ML2', 'Conta aberta', [['Criando a conta (CPF ou CNPJ) passo a passo', 10], ['Configurações iniciais: dados fiscais, Mercado Pago, endereço', 10], ['Erros que travam a conta no começo', 8]]],
+    ['ML3', 'Anúncio que aparece', [['Pesquisa de palavras-chave e título que aparece na busca', 12], ['Fotos dentro das regras do Mercado Livre', 8], ['Ficha técnica, variações e descrição', 12], ['Prática: cadastrando o primeiro anúncio do início ao fim', '15-20', 1], ['Preço, parcelamento e frete grátis', 10], ['Catálogo: quando o anúncio entra e como competir', 10]]],
+    ['ML4', 'Logística', [['Mercado Envios: coleta, agência, Flex e Full', 12], ['Etiqueta, embalagem e prazo de postagem', 8]]],
+    ['ML5', 'Primeiras vendas', [['Respondendo perguntas rápido (e como isso vende)', 8], ['Pós-venda, mensagens e avaliações', 8], ['Termômetro de reputação: como subir e não perder', 10], ['Devoluções, mediações e reclamações', 10], ['Rotina dos primeiros 30 dias', 10]]]
+  ]}
 ];
-const XC = {'Base': '', 'Shopee': 'x-sh', 'TikTok Shop': 'x-tk', 'Mercado Livre': 'x-ml', 'Live': 'x-lv'};
-$('dayList').innerHTML = DAYS.map(d => `<li class="${XC[d[1]]}"><span class="d"><small>dia</small>${d[0]}</span><div><span class="bl">${d[1]}</span><b>${d[2]}</b><span class="o">${d[3]}</span></div></li>`).join('');
+const showGrade = i => {
+  const g = GRADE[i];
+  for (const [j, b] of [...$('gTabs').children].entries()) b.setAttribute('aria-selected', j === i);
+  $('gMods').className = 'gmods ' + g.x;
+  $('gMods').innerHTML = `<p class="gh">${g.h}</p>` + g.m.map((m, j) => `<details${j === 0 ? ' open' : ''}><summary><span class="mc">${m[0]}</span><span class="mt">${m[1]}</span><span class="ml">${m[2].length} aulas</span></summary><ol>${m[2].map((a, n) => `<li><span class="lc">${m[0]}.${n + (m[0].endsWith('0') ? 1 : 1)}</span><span class="la">${a[2] ? '<b class="pr">Prática</b>' : ''}${a[0].replace(/^Prática: /, '')}</span><span class="lm">${a[1]} min</span></li>`).join('')}</ol></details>`).join('');
+};
+$('gTabs').innerHTML = GRADE.map((g, i) => `<button type="button" role="tab" class="${g.x}" data-i="${i}">${g.n}</button>`).join('');
+$('gTabs').addEventListener('click', e => { const b = e.target.closest('button[data-i]'); if (b) showGrade(+b.dataset.i); });
+showGrade(0);
 
 const FAQ = [
-  ['Isso é golpe?', 'Não. Você entra nos programas oficiais de afiliado de cada marketplace, e a comissão é paga pelo próprio marketplace. A gente mostra a conta inteira e não promete renda.'],
-  ['Preciso ter CNPJ?', 'Não. Os programas de afiliado aceitam CPF. O CNPJ só entra lá na frente, se você quiser vender o seu próprio produto.'],
-  ['Preciso comprar estoque?', 'Não. Você divulga produtos de outras lojas e ganha comissão. Estoque só depois, e só do produto que já provou que vende.'],
-  ['Não quero aparecer. Dá certo?', 'Dá. Todos os vídeos do desafio são sem rosto: narração, legenda e imagens do produto, feitos com IA.'],
-  ['Não tenho seguidores.', 'Na Shopee você não precisa de mínimo de seguidores. No TikTok Shop existe um mínimo para ganhar comissão, e o desafio vem com um plano para chegar lá. No Mercado Livre o cadastro passa por análise.'],
-  ['Quanto tempo por dia?', 'De 15 a 30 minutos: uma aula curta e a tarefa do dia.'],
-  ['Não entendo nada de tecnologia.', 'O desafio começa no Dia 0, que explica tudo do zero. Os assistentes de IA fazem a parte pesada: você manda o produto e aprova o que eles devolvem.'],
-  ['Já comprei curso e não terminei.', 'Não é um curso para assistir quando der. É uma tarefa por dia, em turma, com data para acabar.'],
-  ['Quanto eu vou ganhar?', 'A gente não sabe e não promete. Depende do produto, dos vídeos, da sua constância e do mercado. O que a gente garante é o processo: sua vitrine montada e os vídeos no ar.'],
-  ['Como recebo o acesso?', 'Logo depois da confirmação do pagamento, você recebe o acesso e o link da comunidade no WhatsApp.']
+  ['Isso é golpe?', 'Não. Você abre a sua própria loja nos marketplaces oficiais, no seu nome, e o dinheiro das vendas cai na sua conta. A gente ensina o caminho e não promete renda.'],
+  ['Nunca vendi nada. Serve para mim?', 'Serve. O Início tem a trilha "começando do zero": explica o que é marketplace e de onde vem o lucro, sem termo difícil, antes de qualquer cadastro.'],
+  ['Já tenho produto. Preciso ver tudo?', 'Não. Quem já tem produto pula direto para Fornecedor e Margem e depois vai para o curso do seu canal.'],
+  ['Preciso ter CNPJ?', 'Nem sempre para começar: cada canal tem a sua regra, e a aula de abertura de conta mostra o que cada um pede hoje. O módulo Casa em Ordem explica quando vale abrir o MEI e mostra o passo a passo.'],
+  ['Preciso comprar estoque?', 'Sim, em algum momento, porque você vai vender produto físico. O curso ensina a validar a procura antes de comprar e a fazer uma primeira compra pequena, sem travar o seu dinheiro.'],
+  ['Quanto dinheiro preciso para começar?', 'Depende do produto. Tem uma aula só sobre isso, com estoque, embalagem e ferramentas, e a conta feita na calculadora antes de você gastar.'],
+  ['Quanto tempo de aula?', 'As aulas têm de 5 a 15 minutos. O plano de um canal tem entre 43 e 48 aulas. O plano dos três tem 84 aulas, cerca de 14 horas, para fazer no seu ritmo.'],
+  ['Quanto eu vou ganhar?', 'A gente não sabe e não promete. Depende do produto, do preço, da sua constância e do mercado. O que a gente garante é o processo: sua loja aberta do jeito certo e o primeiro anúncio no ar.'],
+  ['Como recebo o acesso?', 'Logo depois da confirmação do pagamento, você recebe o acesso à área de membros e o link da comunidade no WhatsApp.']
 ];
 $('faq').innerHTML = FAQ.map(f => `<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
 
 const ans = {};
 const REC = {
-  shopee: ['Shopee', 'pela Shopee', 'Você não precisa de seguidores e é o caminho mais rápido para a primeira comissão.'],
-  tiktok: ['TikTok Shop', 'pelo TikTok Shop', 'Você já tem público no TikTok, e isso encurta o caminho até a comissão de afiliado.'],
-  ml: ['Mercado Livre', 'pelo Mercado Livre', 'Com o seu perfil no Instagram para divulgar, o maior marketplace do Brasil é um bom lugar para crescer.'],
-  combo: ['Os três canais', '', 'Você grava uma vez e publica em três lugares. Lista e calculadora de todos os canais já vêm dentro.']
+  shopee: ['Shopee', 'pela Shopee', 'Cadastro simples e público que busca preço. É por onde a maioria começa a vender.'],
+  tiktok: ['TikTok Shop', 'pelo TikTok Shop', 'No TikTok Shop o vídeo é a vitrine da loja, e isso combina com o que você quer.'],
+  ml: ['Mercado Livre', 'pelo Mercado Livre', 'O maior marketplace do Brasil, com muita gente buscando produto todo dia.'],
+  combo: ['Os três canais', '', 'Você faz o Início uma vez e abre a sua loja nos três maiores marketplaces do Brasil.']
 };
 const quiz = () => {
   if (!ans.seg || !ans.obj) { $('qK').textContent = `Faltam ${(!ans.exp ? 1 : 0) + (!ans.seg ? 1 : 0) + (!ans.obj ? 1 : 0)} respostas`; return; }
-  const k = ans.obj === 'todos' ? 'combo' : ans.seg === 'tiktok' ? 'tiktok' : ans.obj === 'alcance' && ans.seg === 'insta' ? 'ml' : 'shopee';
+  const k = ans.obj === 'todos' ? 'combo' : (ans.obj === 'alcance' || ans.seg === 'tiktok') ? 'tiktok' : ans.exp === 'vendo' ? 'ml' : 'shopee';
   $('qK').textContent = 'Seu canal para começar';
   $('qT').textContent = REC[k][0];
   $('qP').textContent = REC[k][2];
-  $('qX').textContent = ans.exp === 'nunca' ? 'Como você nunca vendeu, comece pelo Dia 0: ele explica tudo do zero, sem termo difícil.' : ans.exp === 'vendo' ? 'Como você já vende, pode pular o Dia 0 e ir direto para os cadastros.' : 'Desta vez é uma tarefa por dia, com a turma e data para acabar.';
+  $('qX').textContent = ans.exp === 'nunca' ? 'Como você nunca vendeu, comece pela trilha "começando do zero" do Início.' : ans.exp === 'vendo' ? 'Como você já vende, pode pular direto para Fornecedor e Margem e ir para o seu canal.' : 'Desta vez com a ordem certa: produto, preço e loja, uma aula curta de cada vez.';
   const solo = k !== 'combo' ? `<a class="btn buy" data-buy="${k}" href="${CONFIG.checkout[k] || '#plano-' + k}">Começar ${REC[k][1]} · ${brl(P.um)}</a>` : '';
   $('qC').innerHTML = solo + `<a class="btn ${k === 'combo' ? 'buy' : 'ghost'}" style="${k === 'combo' ? '' : 'border-color:var(--ink)'}" href="${CONFIG.checkout.combo || '#planos'}">${k === 'combo' ? 'Quero os três' : 'Ou os três'} · ${brl(P.tres)}</a>`;
 };
@@ -851,11 +906,13 @@ $('quiz').addEventListener('click', e => {
 });
 
 const parse = s => { s = String(s).trim(); if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.'); const n = parseFloat(s); return isFinite(n) ? n : 0; };
+const shopeeFee = p => p < 80 ? p * .20 + 4.5 : p < 100 ? p * .14 + 16 : p < 200 ? p * .14 + 20 : p * .14 + 26;
 const calc = () => {
-  const p = parse($('cP').value), c = parse($('cC').value), v = parse($('cV').value);
-  const por = p * c / 100;
-  $('cOut').textContent = brl(por * v);
-  $('cSay').textContent = por > 0 ? `${brl(por)} por venda, vezes ${v.toLocaleString('pt-BR')} vendas. A calculadora completa ainda desconta imposto e gastos e mostra quanto sobra.` : 'Coloque o preço e a comissão.';
+  const p = parse($('cP').value), c = parse($('cC').value), e = parse($('cV').value);
+  const fee = p > 0 ? shopeeFee(p) : 0, sobra = p - c - e - fee;
+  $('cOut').textContent = brl(sobra);
+  $('cOut').style.color = sobra < 0 ? '#E2584C' : '';
+  $('cSay').textContent = p > 0 ? `Taxa da Shopee: ${brl(fee)}. ${sobra < 0 ? 'Nesse preço, você paga para vender. Suba o preço ou ache um custo menor.' : `Sobra ${Math.round(sobra / p * 100)}% do preço, antes do imposto.`}` : 'Coloque o preço de venda.';
 };
 for (const id of ['cP', 'cC', 'cV']) $(id).addEventListener('input', calc);
 calc();
